@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T00:41:03.869817+00:00",
+  "generated_at": "2026-12-17T00:38:25.430600+00:00",
   "generator": {
     "repo": "GBeurier/nirs4all-cockpit",
     "workflow": "collect.yml",
-    "run_id": "49685543938",
+    "run_id": "49943014593",
     "mode": "ci"
   },
   "packages": [
@@ -13,17 +13,17 @@
       "repo": "nirs4all",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "1.6.1",
-        "latest_prod_tag": "1.6.1",
-        "latest_any_tag": "1.6.1",
-        "expected_prod_version": "1.6.1",
-        "commit": "45a08291dabae4fec793324a5f64d623ce60b7b1",
-        "latest_prod_tag_at": "2026-11-20T15:06:52Z",
-        "latest_release_at": "2026-11-20T15:14:37Z",
-        "latest_version_at": "2026-11-20T15:14:37Z",
+        "manifest_version": "1.7.0",
+        "latest_prod_tag": "1.7.0",
+        "latest_any_tag": "1.7.0",
+        "expected_prod_version": "1.7.0",
+        "commit": "330290fac0e36180e9f5e57d3761229cc78398df",
+        "latest_prod_tag_at": "2026-12-16T21:38:52Z",
+        "latest_release_at": "2026-12-16T21:38:55Z",
+        "latest_version_at": "2026-12-16T21:38:55Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-11-20T15:09:19Z",
-        "commits_ahead_of_latest_prod_tag": 2
+        "last_commit_at": "2026-12-16T21:12:22Z",
+        "commits_ahead_of_latest_prod_tag": 0
       },
       "rollup": "green",
       "flags": [],
@@ -90,7 +90,7 @@
           "registry": "pypi",
           "name": "nirs4all",
           "reason": "The SDK and reference oracle remain separate from the portable Core aggregate; observed PyPI metadata determines the published version",
-          "published_version": "1.6.1",
+          "published_version": "1.7.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -98,19 +98,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 4,
-            "last_week": 121,
-            "last_month": 1928,
+            "last_day": 178,
+            "last_week": 268,
+            "last_month": 2101,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 121,
-              "30d": 1928,
+              "7d": 268,
+              "30d": 2101,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -124,7 +124,7 @@
           "registry": "github-release",
           "name": "nirs4all",
           "reason": "SDK GitHub Releases are tracked separately from package publication and the current source branch",
-          "published_version": "1.6.1",
+          "published_version": "1.7.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -135,13 +135,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 26,
+            "total": 27,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 26
+              "total": 27
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -156,8 +156,8 @@
         {
           "file": "publish.yml",
           "conclusion": "success",
-          "created_at": "2026-11-20T15:07:06Z",
-          "head_sha": "fd5db4af9131f19477867650814f1090f2308d08"
+          "created_at": "2026-12-16T21:38:56Z",
+          "head_sha": "330290fac0e36180e9f5e57d3761229cc78398df"
         }
       ],
       "issues": {
@@ -171,10 +171,10 @@
         "open_prs": 2,
         "closed_prs": 24,
         "merged_prs": 0,
-        "size_kb": 176006,
+        "size_kb": 176124,
         "language": "Python",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-15T15:12:07Z",
+        "pushed_at": "2026-12-16T21:38:53Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -183,14 +183,14 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 400119,
-        "loc_comment": 120730,
-        "loc_blank": 95918,
-        "loc_total": 616767,
-        "files": 1694,
-        "tests": 11278,
+        "loc_code": 384861,
+        "loc_comment": 109459,
+        "loc_blank": 89696,
+        "loc_total": 584016,
+        "files": 1673,
+        "tests": 10596,
         "by_language": {
-          "Python": 398894,
+          "Python": 383636,
           "Shell": 1079,
           "CSS": 127,
           "JavaScript": 19
@@ -200,15 +200,15 @@
       },
       "actions_stats": {
         "workflows": 18,
-        "total_runs": 1876,
+        "total_runs": 1883,
         "recent_total": 93,
-        "recent_success": 69,
-        "recent_failure": 24,
+        "recent_success": 68,
+        "recent_failure": 25,
         "dependabot_recent_total": 7,
         "dependabot_recent_failure": 0,
-        "success_rate": 74.2,
-        "last_conclusion": "failure",
-        "last_created_at": "2026-12-15T03:28:57Z"
+        "success_rate": 73.1,
+        "last_conclusion": "success",
+        "last_created_at": "2026-12-16T21:39:03Z"
       }
     },
     {
@@ -275,13 +275,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 3543,
+            "total": 3548,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 3543
+              "total": 3548
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -359,19 +359,19 @@
       "repo": "nirs4all-methods",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "1.6.1",
-        "latest_prod_tag": "v1.6.1",
-        "latest_any_tag": "v1.6.1",
-        "expected_prod_version": "v1.6.1",
-        "commit": "f5211ca583514cf5344880c867f36c671292e0f3",
-        "latest_prod_tag_at": "2026-12-10T12:50:48Z",
-        "latest_release_at": "2026-12-10T12:54:40Z",
-        "latest_version_at": "2026-12-10T12:54:40Z",
+        "manifest_version": "1.10.0",
+        "latest_prod_tag": "v1.10.0",
+        "latest_any_tag": "v1.10.0",
+        "expected_prod_version": "v1.10.0",
+        "commit": "0f37c1918a3eadaad09c9031850056e8020bd644",
+        "latest_prod_tag_at": "2026-12-16T12:12:20Z",
+        "latest_release_at": "2026-12-16T12:12:59Z",
+        "latest_version_at": "2026-12-16T12:12:59Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-11T15:44:22Z",
-        "commits_ahead_of_latest_prod_tag": 87
+        "last_commit_at": "2026-12-16T15:01:18Z",
+        "commits_ahead_of_latest_prod_tag": 2
       },
-      "rollup": "stale",
+      "rollup": "green",
       "flags": [],
       "targets": [
         {
@@ -407,7 +407,7 @@
           "registry": "pypi",
           "name": "nirs4all-methods",
           "reason": null,
-          "published_version": "1.6.1",
+          "published_version": "1.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -415,19 +415,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 19,
-            "last_week": 698,
-            "last_month": 4832,
+            "last_day": 495,
+            "last_week": 1001,
+            "last_month": 5303,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 698,
-              "30d": 4832,
+              "7d": 1001,
+              "30d": 5303,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -441,7 +441,7 @@
           "registry": "pypi",
           "name": "pls4all",
           "reason": null,
-          "published_version": "1.6.1",
+          "published_version": "1.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -449,19 +449,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 55,
-            "last_week": 907,
-            "last_month": 5605,
+            "last_day": 401,
+            "last_week": 1240,
+            "last_month": 5971,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 907,
-              "30d": 5605,
+              "7d": 1240,
+              "30d": 5971,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -475,7 +475,7 @@
           "registry": "npm",
           "name": "@nirs4all/methods",
           "reason": null,
-          "published_version": "1.6.1",
+          "published_version": "1.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -485,17 +485,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 3479,
+            "last_month": 3481,
             "total": null,
             "source": "npm",
             "by_version": [],
             "windows": {
               "7d": null,
-              "30d": 3479,
+              "30d": 3481,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -509,8 +509,8 @@
           "registry": "r-universe",
           "name": "n4m",
           "reason": null,
-          "published_version": "1.5.1",
-          "status": "stale",
+          "published_version": "1.10.0",
+          "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
           "former_version": null,
@@ -538,8 +538,8 @@
           "registry": "r-universe",
           "name": "pls4all",
           "reason": null,
-          "published_version": "1.5.1",
-          "status": "stale",
+          "published_version": "1.10.0",
+          "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
           "former_version": null,
@@ -587,7 +587,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -621,7 +621,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -635,7 +635,7 @@
           "registry": "github-release",
           "name": "nirs4all-methods",
           "reason": null,
-          "published_version": "1.6.1",
+          "published_version": "1.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -646,13 +646,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 485,
+            "total": 506,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 485
+              "total": 506
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -696,26 +696,26 @@
         {
           "file": "release-wheels.yml",
           "conclusion": "success",
-          "created_at": "2026-12-10T12:50:53Z",
-          "head_sha": "7f492895cea1d22ecf8340f562be9077df45247a"
+          "created_at": "2026-12-16T12:12:24Z",
+          "head_sha": "ab943c96f157cbc86898c147db8295d008375e61"
         },
         {
           "file": "release-python.yml",
           "conclusion": "success",
-          "created_at": "2026-12-10T12:50:53Z",
-          "head_sha": "7f492895cea1d22ecf8340f562be9077df45247a"
+          "created_at": "2026-12-16T12:12:24Z",
+          "head_sha": "ab943c96f157cbc86898c147db8295d008375e61"
         },
         {
           "file": "release-npm.yml",
           "conclusion": "success",
-          "created_at": "2026-12-10T12:50:53Z",
-          "head_sha": "7f492895cea1d22ecf8340f562be9077df45247a"
+          "created_at": "2026-12-16T12:12:24Z",
+          "head_sha": "ab943c96f157cbc86898c147db8295d008375e61"
         },
         {
           "file": "release-r.yml",
           "conclusion": "success",
-          "created_at": "2026-12-10T12:50:53Z",
-          "head_sha": "7f492895cea1d22ecf8340f562be9077df45247a"
+          "created_at": "2026-12-16T18:01:56Z",
+          "head_sha": "0f37c1918a3eadaad09c9031850056e8020bd644"
         }
       ],
       "issues": {
@@ -729,10 +729,10 @@
         "open_prs": 0,
         "closed_prs": 3,
         "merged_prs": 0,
-        "size_kb": 580017,
+        "size_kb": 581689,
         "language": "C++",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-16T00:25:23Z",
+        "pushed_at": "2026-12-16T18:01:53Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -741,26 +741,26 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 570270,
-        "loc_comment": 64225,
-        "loc_blank": 59772,
-        "loc_total": 694267,
-        "files": 2297,
-        "tests": 2941,
+        "loc_code": 639333,
+        "loc_comment": 70132,
+        "loc_blank": 66548,
+        "loc_total": 776013,
+        "files": 2689,
+        "tests": 3496,
         "by_language": {
-          "Python": 280293,
-          "C++": 135264,
-          "C": 37722,
-          "Rust": 21922,
-          "C++ header": 19778,
-          "R": 17993,
-          "JavaScript": 15557,
-          "TypeScript": 13041,
-          "MATLAB/Octave": 10331,
-          "C/C++ header": 8038,
-          "HTML": 7269,
-          "CSS": 1670,
-          "Shell": 1392
+          "Python": 331785,
+          "C++": 142766,
+          "C": 39282,
+          "Rust": 22735,
+          "R": 20606,
+          "C++ header": 20279,
+          "JavaScript": 16021,
+          "TypeScript": 14471,
+          "MATLAB/Octave": 11116,
+          "C/C++ header": 8823,
+          "HTML": 7789,
+          "CSS": 2072,
+          "Shell": 1588
         },
         "coverage_pct": 49.0,
         "source": "local-scan"
@@ -769,13 +769,13 @@
         "workflows": 22,
         "total_runs": 2500,
         "recent_total": 100,
-        "recent_success": 77,
+        "recent_success": 79,
         "recent_failure": 21,
         "dependabot_recent_total": 0,
         "dependabot_recent_failure": 0,
-        "success_rate": 78.6,
-        "last_conclusion": "failure",
-        "last_created_at": "2026-12-15T03:40:44Z"
+        "success_rate": 79.0,
+        "last_conclusion": "success",
+        "last_created_at": "2026-12-16T22:24:55Z"
       }
     },
     {
@@ -783,17 +783,17 @@
       "repo": "nirs4all-methods",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.6.0",
-        "latest_prod_tag": "n4m-v0.6.0",
-        "latest_any_tag": "n4m-v0.6.0",
-        "expected_prod_version": "0.6.0",
-        "commit": "f5211ca583514cf5344880c867f36c671292e0f3",
-        "latest_prod_tag_at": "2026-12-09T01:17:09Z",
-        "latest_release_at": "2026-12-10T12:54:40Z",
-        "latest_version_at": "2026-12-09T01:17:09Z",
+        "manifest_version": "0.7.0",
+        "latest_prod_tag": "n4m-v0.7.0",
+        "latest_any_tag": "n4m-v0.7.0",
+        "expected_prod_version": "0.7.0",
+        "commit": "0f37c1918a3eadaad09c9031850056e8020bd644",
+        "latest_prod_tag_at": "2026-12-16T12:12:20Z",
+        "latest_release_at": "2026-12-16T12:12:59Z",
+        "latest_version_at": "2026-12-16T12:12:20Z",
         "latest_version_source": "tag",
-        "last_commit_at": "2026-12-11T15:44:22Z",
-        "commits_ahead_of_latest_prod_tag": 97
+        "last_commit_at": "2026-12-16T15:01:18Z",
+        "commits_ahead_of_latest_prod_tag": 2
       },
       "rollup": "green",
       "flags": [],
@@ -802,7 +802,7 @@
           "registry": "crates",
           "name": "n4m",
           "reason": "Rust binding component; its n4m-v tags and Cargo version are independent of the Methods product version",
-          "published_version": "0.6.0",
+          "published_version": "0.7.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -812,17 +812,21 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 8491,
-            "total": 10074,
+            "last_month": 8259,
+            "total": 10115,
             "source": "crates.io",
             "by_version": [
               {
+                "version": "0.7.0",
+                "downloads": 37
+              },
+              {
                 "version": "0.6.0",
-                "downloads": 120
+                "downloads": 121
               },
               {
                 "version": "0.5.0",
-                "downloads": 808
+                "downloads": 811
               },
               {
                 "version": "0.4.2",
@@ -868,10 +872,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 8491,
-              "total": 10074
+              "90d": 8259,
+              "total": 10115
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -886,8 +890,8 @@
         {
           "file": "release-n4m-crate.yml",
           "conclusion": "success",
-          "created_at": "2026-12-09T01:17:13Z",
-          "head_sha": "ebcacb7efe10f8079645f9081c1025f5679b02d4"
+          "created_at": "2026-12-16T12:12:24Z",
+          "head_sha": "ab943c96f157cbc86898c147db8295d008375e61"
         }
       ],
       "issues": {
@@ -901,10 +905,10 @@
         "open_prs": 0,
         "closed_prs": 3,
         "merged_prs": 0,
-        "size_kb": 580017,
+        "size_kb": 581689,
         "language": "Rust",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-16T00:25:23Z",
+        "pushed_at": "2026-12-16T18:01:53Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -913,26 +917,26 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 570270,
-        "loc_comment": 64225,
-        "loc_blank": 59772,
-        "loc_total": 694267,
-        "files": 2297,
-        "tests": 2941,
+        "loc_code": 639333,
+        "loc_comment": 70132,
+        "loc_blank": 66548,
+        "loc_total": 776013,
+        "files": 2689,
+        "tests": 3496,
         "by_language": {
-          "Python": 280293,
-          "C++": 135264,
-          "C": 37722,
-          "Rust": 21922,
-          "C++ header": 19778,
-          "R": 17993,
-          "JavaScript": 15557,
-          "TypeScript": 13041,
-          "MATLAB/Octave": 10331,
-          "C/C++ header": 8038,
-          "HTML": 7269,
-          "CSS": 1670,
-          "Shell": 1392
+          "Python": 331785,
+          "C++": 142766,
+          "C": 39282,
+          "Rust": 22735,
+          "R": 20606,
+          "C++ header": 20279,
+          "JavaScript": 16021,
+          "TypeScript": 14471,
+          "MATLAB/Octave": 11116,
+          "C/C++ header": 8823,
+          "HTML": 7789,
+          "CSS": 2072,
+          "Shell": 1588
         },
         "coverage_pct": 49.0,
         "source": "local-scan"
@@ -941,13 +945,13 @@
         "workflows": 22,
         "total_runs": 2500,
         "recent_total": 100,
-        "recent_success": 77,
+        "recent_success": 79,
         "recent_failure": 21,
         "dependabot_recent_total": 0,
         "dependabot_recent_failure": 0,
-        "success_rate": 78.6,
-        "last_conclusion": "failure",
-        "last_created_at": "2026-12-15T03:40:44Z"
+        "success_rate": 79.0,
+        "last_conclusion": "success",
+        "last_created_at": "2026-12-16T22:24:55Z"
       }
     },
     {
@@ -1011,19 +1015,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 6,
-            "last_week": 416,
-            "last_month": 2135,
+            "last_day": 139,
+            "last_week": 533,
+            "last_month": 2263,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 416,
-              "30d": 2135,
+              "7d": 533,
+              "30d": 2263,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1047,21 +1051,21 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 5582,
-            "total": 6640,
+            "last_month": 5381,
+            "total": 6678,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.5.0",
-                "downloads": 101
+                "downloads": 102
               },
               {
                 "version": "0.4.2",
-                "downloads": 12
+                "downloads": 45
               },
               {
                 "version": "0.4.1",
-                "downloads": 145
+                "downloads": 147
               },
               {
                 "version": "0.4.0",
@@ -1069,7 +1073,7 @@
               },
               {
                 "version": "0.3.1",
-                "downloads": 293
+                "downloads": 295
               },
               {
                 "version": "0.3.0",
@@ -1135,10 +1139,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 5582,
-              "total": 6640
+              "90d": 5381,
+              "total": 6678
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1162,21 +1166,21 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 5481,
-            "total": 6489,
+            "last_month": 5281,
+            "total": 6527,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.5.0",
-                "downloads": 98
+                "downloads": 99
               },
               {
                 "version": "0.4.2",
-                "downloads": 9
+                "downloads": 42
               },
               {
                 "version": "0.4.1",
-                "downloads": 141
+                "downloads": 143
               },
               {
                 "version": "0.4.0",
@@ -1184,7 +1188,7 @@
               },
               {
                 "version": "0.3.1",
-                "downloads": 289
+                "downloads": 291
               },
               {
                 "version": "0.3.0",
@@ -1250,10 +1254,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 5481,
-              "total": 6489
+              "90d": 5281,
+              "total": 6527
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1277,7 +1281,7 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 160,
+            "last_month": 151,
             "total": 360,
             "source": "crates.io",
             "by_version": [
@@ -1365,10 +1369,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 160,
+              "90d": 151,
               "total": 360
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1392,7 +1396,7 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 175,
+            "last_month": 160,
             "total": 370,
             "source": "crates.io",
             "by_version": [
@@ -1480,10 +1484,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 175,
+              "90d": 160,
               "total": 370
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1507,17 +1511,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 2874,
+            "last_month": 2884,
             "total": null,
             "source": "npm",
             "by_version": [],
             "windows": {
               "7d": null,
-              "30d": 2874,
+              "30d": 2884,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1606,7 +1610,7 @@
             "windows": {
               "total": 556
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1790,19 +1794,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 13,
-            "last_week": 511,
-            "last_month": 3767,
+            "last_day": 236,
+            "last_week": 656,
+            "last_month": 3981,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 511,
-              "30d": 3767,
+              "7d": 656,
+              "30d": 3981,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1826,8 +1830,8 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 4603,
-            "total": 5916,
+            "last_month": 4418,
+            "total": 5950,
             "source": "crates.io",
             "by_version": [
               {
@@ -1836,11 +1840,11 @@
               },
               {
                 "version": "0.5.0",
-                "downloads": 20
+                "downloads": 53
               },
               {
                 "version": "0.4.0",
-                "downloads": 98
+                "downloads": 99
               },
               {
                 "version": "0.3.9",
@@ -1914,10 +1918,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 4603,
-              "total": 5916
+              "90d": 4418,
+              "total": 5950
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1941,8 +1945,8 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 4464,
-            "total": 5678,
+            "last_month": 4280,
+            "total": 5712,
             "source": "crates.io",
             "by_version": [
               {
@@ -1951,11 +1955,11 @@
               },
               {
                 "version": "0.5.0",
-                "downloads": 15
+                "downloads": 48
               },
               {
                 "version": "0.4.0",
-                "downloads": 94
+                "downloads": 95
               },
               {
                 "version": "0.3.9",
@@ -2029,10 +2033,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 4464,
-              "total": 5678
+              "90d": 4280,
+              "total": 5712
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2147,7 +2151,7 @@
               "90d": 273,
               "total": 585
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2262,7 +2266,7 @@
               "90d": 273,
               "total": 601
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2286,17 +2290,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 3556,
+            "last_month": 3594,
             "total": null,
             "source": "npm",
             "by_version": [],
             "windows": {
               "7d": null,
-              "30d": 3556,
+              "30d": 3594,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2359,7 +2363,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2390,7 +2394,7 @@
             "windows": {
               "total": 760
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2575,19 +2579,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 8,
-            "last_week": 92,
-            "last_month": 1765,
+            "last_day": 131,
+            "last_week": 194,
+            "last_month": 1877,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 92,
-              "30d": 1765,
+              "7d": 194,
+              "30d": 1877,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2611,7 +2615,7 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 389,
+            "last_month": 387,
             "total": 832,
             "source": "crates.io",
             "by_version": [
@@ -2699,10 +2703,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 389,
+              "90d": 387,
               "total": 832
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2817,7 +2821,7 @@
               "90d": 161,
               "total": 425
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2841,7 +2845,7 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 173,
+            "last_month": 172,
             "total": 436,
             "source": "crates.io",
             "by_version": [
@@ -2929,10 +2933,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 173,
+              "90d": 172,
               "total": 436
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2956,17 +2960,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 2165,
+            "last_month": 2194,
             "total": null,
             "source": "npm",
             "by_version": [],
             "windows": {
               "7d": null,
-              "30d": 2165,
+              "30d": 2194,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3029,7 +3033,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3054,13 +3058,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 649,
+            "total": 651,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 649
+              "total": 651
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3223,7 +3227,7 @@
             "windows": {
               "total": 2
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3303,19 +3307,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 2,
-            "last_week": 9,
-            "last_month": 166,
+            "last_day": 12,
+            "last_week": 17,
+            "last_month": 174,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 9,
-              "30d": 166,
+              "7d": 17,
+              "30d": 174,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3419,7 +3423,7 @@
             "windows": {
               "total": 6
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3441,19 +3445,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 2,
-            "last_week": 8,
-            "last_month": 169,
+            "last_day": 16,
+            "last_week": 22,
+            "last_month": 183,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 8,
-              "30d": 169,
+              "7d": 22,
+              "30d": 183,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3588,19 +3592,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 0,
-            "last_week": 5,
-            "last_month": 27,
+            "last_day": 10,
+            "last_week": 15,
+            "last_month": 37,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 5,
-              "30d": 27,
+              "7d": 15,
+              "30d": 37,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3631,7 +3635,7 @@
             "windows": {
               "total": 0
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3703,19 +3707,19 @@
       "repo": "nirs4all-core",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.7.0",
-        "latest_prod_tag": "v0.7.0",
-        "latest_any_tag": "v0.7.0",
-        "expected_prod_version": "v0.7.0",
-        "commit": "c39a08ff8a46837ab3e358b97fb248b0de50b032",
-        "latest_prod_tag_at": "2026-11-26T18:32:58Z",
-        "latest_release_at": "2026-11-26T18:33:23Z",
-        "latest_version_at": "2026-11-26T18:33:23Z",
+        "manifest_version": "0.8.0",
+        "latest_prod_tag": "v0.8.0",
+        "latest_any_tag": "v0.8.0",
+        "expected_prod_version": "v0.8.0",
+        "commit": "be17348cde0c307e2073324ab623cf308ba756b8",
+        "latest_prod_tag_at": "2026-12-16T20:43:58Z",
+        "latest_release_at": "2026-12-16T20:44:23Z",
+        "latest_version_at": "2026-12-16T20:44:23Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-11-26T18:51:33Z",
-        "commits_ahead_of_latest_prod_tag": 1
+        "last_commit_at": "2026-12-16T20:26:41Z",
+        "commits_ahead_of_latest_prod_tag": 0
       },
-      "rollup": "green",
+      "rollup": "stale",
       "flags": [],
       "targets": [
         {
@@ -3751,7 +3755,7 @@
           "registry": "pypi",
           "name": "nirs4all-core",
           "reason": "Core Python aggregate distribution; observed registry versions determine publication status",
-          "published_version": "0.7.0",
+          "published_version": "0.8.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -3759,19 +3763,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 28,
-            "last_week": 331,
-            "last_month": 3166,
+            "last_day": 175,
+            "last_week": 450,
+            "last_month": 3305,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 331,
-              "30d": 3166,
+              "7d": 450,
+              "30d": 3305,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3785,7 +3789,7 @@
           "registry": "crates",
           "name": "nirs4all",
           "reason": "Core Rust aggregate distribution; observed registry versions determine publication status",
-          "published_version": "0.7.0",
+          "published_version": "0.8.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -3795,10 +3799,14 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 3182,
-            "total": 5354,
+            "last_month": 2989,
+            "total": 5361,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.8.0",
+                "downloads": 7
+              },
               {
                 "version": "0.7.0",
                 "downloads": 7
@@ -3874,19 +3882,15 @@
               {
                 "version": "0.3.29",
                 "downloads": 33
-              },
-              {
-                "version": "0.3.28",
-                "downloads": 135
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 3182,
-              "total": 5354
+              "90d": 2989,
+              "total": 5361
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3901,7 +3905,7 @@
           "name": "nirs4all",
           "reason": "Core JavaScript/WASM aggregate distribution; observed registry versions determine publication status",
           "published_version": "0.7.0",
-          "status": "green",
+          "status": "stale",
           "lifecycle": null,
           "lifecycle_reason": null,
           "former_version": null,
@@ -3910,17 +3914,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 1799,
+            "last_month": 1812,
             "total": null,
             "source": "npm",
             "by_version": [],
             "windows": {
               "7d": null,
-              "30d": 1799,
+              "30d": 1812,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3934,7 +3938,7 @@
           "registry": "github-release",
           "name": "nirs4all-core",
           "reason": "Core source/SBOM and MATLAB/Octave archives with SHA256SUMS; observed release metadata determines the published version; the separate R product is owned by nirs4all-r",
-          "published_version": "0.7.0",
+          "published_version": "0.8.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -3945,13 +3949,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 545,
+            "total": 556,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 545
+              "total": 556
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3966,32 +3970,32 @@
         {
           "file": "release-source.yml",
           "conclusion": "success",
-          "created_at": "2026-11-26T18:33:04Z",
-          "head_sha": "2bc85980b22b21b3990631dbd1cb6080762e0735"
+          "created_at": "2026-12-16T20:44:02Z",
+          "head_sha": "be17348cde0c307e2073324ab623cf308ba756b8"
         },
         {
           "file": "release-matlab.yml",
           "conclusion": "success",
-          "created_at": "2026-11-26T18:33:04Z",
-          "head_sha": "2bc85980b22b21b3990631dbd1cb6080762e0735"
+          "created_at": "2026-12-16T20:44:02Z",
+          "head_sha": "be17348cde0c307e2073324ab623cf308ba756b8"
         },
         {
           "file": "release-python.yml",
           "conclusion": "success",
-          "created_at": "2026-11-26T18:33:04Z",
-          "head_sha": "2bc85980b22b21b3990631dbd1cb6080762e0735"
+          "created_at": "2026-12-16T20:44:02Z",
+          "head_sha": "be17348cde0c307e2073324ab623cf308ba756b8"
         },
         {
           "file": "release-crates.yml",
           "conclusion": "success",
-          "created_at": "2026-11-26T18:33:04Z",
-          "head_sha": "2bc85980b22b21b3990631dbd1cb6080762e0735"
+          "created_at": "2026-12-16T20:44:02Z",
+          "head_sha": "be17348cde0c307e2073324ab623cf308ba756b8"
         },
         {
           "file": "release-npm.yml",
           "conclusion": "success",
-          "created_at": "2026-11-26T18:33:04Z",
-          "head_sha": "2bc85980b22b21b3990631dbd1cb6080762e0735"
+          "created_at": "2026-12-16T23:04:35Z",
+          "head_sha": "be17348cde0c307e2073324ab623cf308ba756b8"
         }
       ],
       "issues": {
@@ -4005,10 +4009,10 @@
         "open_prs": 0,
         "closed_prs": 0,
         "merged_prs": 0,
-        "size_kb": 4934,
+        "size_kb": 5064,
         "language": "Rust",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-15T15:12:05Z",
+        "pushed_at": "2026-12-16T20:43:59Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -4017,26 +4021,27 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 75004,
-        "loc_comment": 4548,
-        "loc_blank": 4921,
-        "loc_total": 84473,
-        "files": 333,
-        "tests": 722,
+        "loc_code": 141919,
+        "loc_comment": 7414,
+        "loc_blank": 8024,
+        "loc_total": 157357,
+        "files": 483,
+        "tests": 1177,
         "by_language": {
-          "Rust": 38048,
-          "Python": 20296,
-          "JavaScript": 10042,
-          "MATLAB/Octave": 5199,
-          "TypeScript": 1127,
-          "Shell": 292
+          "Rust": 87606,
+          "Python": 31242,
+          "JavaScript": 15346,
+          "MATLAB/Octave": 5693,
+          "TypeScript": 1726,
+          "Shell": 292,
+          "R": 14
         },
         "coverage_pct": null,
         "source": "local-scan"
       },
       "actions_stats": {
-        "workflows": 9,
-        "total_runs": 318,
+        "workflows": 10,
+        "total_runs": 322,
         "recent_total": 100,
         "recent_success": 95,
         "recent_failure": 4,
@@ -4044,7 +4049,7 @@
         "dependabot_recent_failure": 0,
         "success_rate": 96.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-11-26T18:51:36Z"
+        "last_created_at": "2026-12-16T20:44:02Z"
       }
     },
     {
@@ -4052,16 +4057,16 @@
       "repo": "nirs4all-r",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.8.0",
-        "latest_prod_tag": "v0.8.0",
-        "latest_any_tag": "v0.8.0",
-        "expected_prod_version": "v0.8.0",
-        "commit": "0097220417588cbab5ba75cd6b0d8203d09d6d05",
-        "latest_prod_tag_at": "2026-11-20T11:17:07Z",
-        "latest_release_at": "2026-11-20T11:21:14Z",
-        "latest_version_at": "2026-11-20T11:21:14Z",
+        "manifest_version": "0.9.0",
+        "latest_prod_tag": "v0.9.0",
+        "latest_any_tag": "v0.9.0",
+        "expected_prod_version": "v0.9.0",
+        "commit": "1f6090b34766f1b32253296fe146ab225011e6da",
+        "latest_prod_tag_at": "2026-12-16T22:24:26Z",
+        "latest_release_at": "2026-12-16T22:24:35Z",
+        "latest_version_at": "2026-12-16T22:24:35Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-11-20T11:18:02Z",
+        "last_commit_at": "2026-12-16T23:43:40Z",
         "commits_ahead_of_latest_prod_tag": 1
       },
       "rollup": "green",
@@ -4071,7 +4076,7 @@
           "registry": "r-universe",
           "name": "nirs4all",
           "reason": "Separate end-user R product; R-universe source availability, binary platform qualification and CRAN submission are separate observations",
-          "published_version": "0.8.0",
+          "published_version": "0.9.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4120,7 +4125,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4143,10 +4148,10 @@
         "open_prs": 1,
         "closed_prs": 0,
         "merged_prs": 0,
-        "size_kb": 993,
+        "size_kb": 1062,
         "language": "R",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-15T15:12:09Z",
+        "pushed_at": "2026-12-16T23:56:24Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -4155,30 +4160,30 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 19733,
-        "loc_comment": 1788,
-        "loc_blank": 774,
-        "loc_total": 22295,
-        "files": 146,
+        "loc_code": 21146,
+        "loc_comment": 1950,
+        "loc_blank": 844,
+        "loc_total": 23940,
+        "files": 158,
         "tests": 0,
         "by_language": {
-          "R": 19022,
-          "Python": 711
+          "R": 20416,
+          "Python": 730
         },
         "coverage_pct": null,
         "source": "local-scan"
       },
       "actions_stats": {
         "workflows": 1,
-        "total_runs": 3,
-        "recent_total": 3,
-        "recent_success": 3,
+        "total_runs": 5,
+        "recent_total": 5,
+        "recent_success": 5,
         "recent_failure": 0,
         "dependabot_recent_total": 0,
         "dependabot_recent_failure": 0,
         "success_rate": 100.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-11-20T11:18:04Z"
+        "last_created_at": "2026-12-16T23:56:26Z"
       }
     },
     {
@@ -4213,19 +4218,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 0,
-            "last_week": 4,
-            "last_month": 33,
+            "last_day": 11,
+            "last_week": 15,
+            "last_month": 44,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 4,
-              "30d": 33,
+              "7d": 15,
+              "30d": 44,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4357,19 +4362,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 1,
-            "last_week": 6,
-            "last_month": 77,
+            "last_day": 14,
+            "last_week": 15,
+            "last_month": 79,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 6,
-              "30d": 77,
+              "7d": 15,
+              "30d": 79,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4469,19 +4474,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 3,
-            "last_week": 7,
-            "last_month": 62,
+            "last_day": 0,
+            "last_week": 5,
+            "last_month": 61,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 7,
-              "30d": 62,
+              "7d": 5,
+              "30d": 61,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4554,17 +4559,17 @@
       "repo": "dag-ml",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.8.3",
-        "latest_prod_tag": "v0.8.3",
-        "latest_any_tag": "v0.8.3",
-        "expected_prod_version": "v0.8.3",
-        "commit": "8c4507ab4f2006f18339795dd4765ccef388f0e5",
-        "latest_prod_tag_at": "2026-12-10T08:25:50Z",
-        "latest_release_at": "2026-12-10T08:45:08Z",
-        "latest_version_at": "2026-12-10T08:45:08Z",
+        "manifest_version": "0.10.0",
+        "latest_prod_tag": "v0.10.0",
+        "latest_any_tag": "v0.10.0",
+        "expected_prod_version": "v0.10.0",
+        "commit": "5aa36f17032b71dea8c1ec4e961f9d06b8fbc45d",
+        "latest_prod_tag_at": "2026-12-16T13:36:48Z",
+        "latest_release_at": "2026-12-16T14:05:02Z",
+        "latest_version_at": "2026-12-16T14:05:02Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-10T12:40:23Z",
-        "commits_ahead_of_latest_prod_tag": 1
+        "last_commit_at": "2026-12-16T13:21:25Z",
+        "commits_ahead_of_latest_prod_tag": 0
       },
       "rollup": "stale",
       "flags": [],
@@ -4602,7 +4607,7 @@
           "registry": "pypi",
           "name": "dag-ml",
           "reason": "Standalone DAG-ML Python binding; observed PyPI metadata determines the published version separately from the current source branch",
-          "published_version": "0.8.3",
+          "published_version": "0.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4610,19 +4615,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 17,
-            "last_week": 701,
-            "last_month": 3822,
+            "last_day": 450,
+            "last_week": 1106,
+            "last_month": 4261,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 701,
-              "30d": 3822,
+              "7d": 1106,
+              "30d": 4261,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4636,7 +4641,7 @@
           "registry": "npm",
           "name": "dag-ml-wasm",
           "reason": "Standalone DAG-ML JavaScript/WASM binding; observed npm versions determine publication status",
-          "published_version": "0.8.3",
+          "published_version": "0.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4646,17 +4651,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 2666,
+            "last_month": 2722,
             "total": null,
             "source": "npm",
             "by_version": [],
             "windows": {
               "7d": null,
-              "30d": 2666,
+              "30d": 2722,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4670,7 +4675,7 @@
           "registry": "crates",
           "name": "dag-ml",
           "reason": null,
-          "published_version": "0.8.3",
+          "published_version": "0.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4680,10 +4685,14 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 4069,
-            "total": 7302,
+            "last_month": 4072,
+            "total": 7339,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.10.0",
+                "downloads": 36
+              },
               {
                 "version": "0.8.3",
                 "downloads": 3
@@ -4698,7 +4707,7 @@
               },
               {
                 "version": "0.5.0",
-                "downloads": 268
+                "downloads": 269
               },
               {
                 "version": "0.4.5",
@@ -4759,19 +4768,15 @@
               {
                 "version": "0.3.30",
                 "downloads": 380
-              },
-              {
-                "version": "0.3.29",
-                "downloads": 45
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 4069,
-              "total": 7302
+              "90d": 4072,
+              "total": 7339
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4785,7 +4790,7 @@
           "registry": "crates",
           "name": "dag-ml-core",
           "reason": null,
-          "published_version": "0.8.3",
+          "published_version": "0.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4795,10 +4800,14 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 5811,
-            "total": 9815,
+            "last_month": 5836,
+            "total": 9873,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.10.0",
+                "downloads": 55
+              },
               {
                 "version": "0.8.3",
                 "downloads": 30
@@ -4813,7 +4822,7 @@
               },
               {
                 "version": "0.5.0",
-                "downloads": 498
+                "downloads": 501
               },
               {
                 "version": "0.4.5",
@@ -4874,19 +4883,15 @@
               {
                 "version": "0.3.30",
                 "downloads": 405
-              },
-              {
-                "version": "0.3.29",
-                "downloads": 59
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 5811,
-              "total": 9815
+              "90d": 5836,
+              "total": 9873
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4900,7 +4905,7 @@
           "registry": "crates",
           "name": "dag-ml-arrow",
           "reason": null,
-          "published_version": "0.8.3",
+          "published_version": "0.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4910,10 +4915,14 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 493,
-            "total": 1090,
+            "last_month": 503,
+            "total": 1101,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.10.0",
+                "downloads": 11
+              },
               {
                 "version": "0.8.3",
                 "downloads": 16
@@ -4989,19 +4998,15 @@
               {
                 "version": "0.3.30",
                 "downloads": 20
-              },
-              {
-                "version": "0.3.29",
-                "downloads": 20
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 493,
-              "total": 1090
+              "90d": 503,
+              "total": 1101
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5015,7 +5020,7 @@
           "registry": "crates",
           "name": "dag-ml-capi",
           "reason": null,
-          "published_version": "0.8.3",
+          "published_version": "0.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -5025,10 +5030,14 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 297,
-            "total": 852,
+            "last_month": 299,
+            "total": 854,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.10.0",
+                "downloads": 2
+              },
               {
                 "version": "0.8.3",
                 "downloads": 5
@@ -5104,19 +5113,15 @@
               {
                 "version": "0.3.30",
                 "downloads": 14
-              },
-              {
-                "version": "0.3.29",
-                "downloads": 12
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 297,
-              "total": 852
+              "90d": 299,
+              "total": 854
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5130,7 +5135,7 @@
           "registry": "crates",
           "name": "dag-ml-cli",
           "reason": null,
-          "published_version": "0.8.3",
+          "published_version": "0.10.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -5140,10 +5145,14 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 320,
-            "total": 926,
+            "last_month": 326,
+            "total": 933,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.10.0",
+                "downloads": 7
+              },
               {
                 "version": "0.8.3",
                 "downloads": 7
@@ -5219,19 +5228,15 @@
               {
                 "version": "0.3.30",
                 "downloads": 11
-              },
-              {
-                "version": "0.3.29",
-                "downloads": 12
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 320,
-              "total": 926
+              "90d": 326,
+              "total": 933
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5275,14 +5280,14 @@
         {
           "file": "release-python.yml",
           "conclusion": "success",
-          "created_at": "2026-12-10T08:26:11Z",
-          "head_sha": "85f84c3b60a803334922a2b6e706ad4d271f4c60"
+          "created_at": "2026-12-16T13:36:52Z",
+          "head_sha": "5aa36f17032b71dea8c1ec4e961f9d06b8fbc45d"
         },
         {
           "file": "release-npm.yml",
           "conclusion": "success",
-          "created_at": "2026-12-10T08:26:11Z",
-          "head_sha": "85f84c3b60a803334922a2b6e706ad4d271f4c60"
+          "created_at": "2026-12-16T13:36:52Z",
+          "head_sha": "5aa36f17032b71dea8c1ec4e961f9d06b8fbc45d"
         }
       ],
       "issues": {
@@ -5296,10 +5301,10 @@
         "open_prs": 0,
         "closed_prs": 1,
         "merged_prs": 0,
-        "size_kb": 607995,
+        "size_kb": 608041,
         "language": "Rust",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-14T21:36:00Z",
+        "pushed_at": "2026-12-16T13:36:50Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -5308,31 +5313,30 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 340112,
-        "loc_comment": 14050,
-        "loc_blank": 17471,
-        "loc_total": 371633,
-        "files": 602,
-        "tests": 2297,
+        "loc_code": 286256,
+        "loc_comment": 11423,
+        "loc_blank": 14738,
+        "loc_total": 312417,
+        "files": 495,
+        "tests": 1929,
         "by_language": {
-          "Rust": 248682,
-          "Python": 74440,
-          "JavaScript": 7316,
-          "MATLAB/Octave": 4236,
-          "R": 3119,
+          "Rust": 217696,
+          "Python": 59854,
+          "R": 2582,
+          "JavaScript": 2527,
+          "MATLAB/Octave": 1857,
           "C": 979,
           "C/C++ header": 526,
-          "TypeScript": 312,
-          "C++": 256,
           "HTML": 124,
-          "Shell": 122
+          "Shell": 67,
+          "TypeScript": 44
         },
         "coverage_pct": 81.5,
         "source": "local-scan"
       },
       "actions_stats": {
-        "workflows": 13,
-        "total_runs": 1152,
+        "workflows": 9,
+        "total_runs": 1157,
         "recent_total": 84,
         "recent_success": 79,
         "recent_failure": 4,
@@ -5340,7 +5344,7 @@
         "dependabot_recent_failure": 0,
         "success_rate": 95.2,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-10T12:42:22Z"
+        "last_created_at": "2026-12-16T13:36:55Z"
       }
     },
     {
@@ -5404,19 +5408,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 5,
-            "last_week": 447,
-            "last_month": 1707,
+            "last_day": 83,
+            "last_week": 496,
+            "last_month": 1783,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 447,
-              "30d": 1707,
+              "7d": 496,
+              "30d": 1783,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5440,17 +5444,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 1235,
+            "last_month": 1237,
             "total": null,
             "source": "npm",
             "by_version": [],
             "windows": {
               "7d": null,
-              "30d": 1235,
+              "30d": 1237,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5503,21 +5507,21 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 5333,
-            "total": 8757,
+            "last_month": 5367,
+            "total": 8793,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.3.1",
-                "downloads": 5
+                "downloads": 38
               },
               {
                 "version": "0.3.0",
-                "downloads": 99
+                "downloads": 100
               },
               {
                 "version": "0.2.17",
-                "downloads": 521
+                "downloads": 522
               },
               {
                 "version": "0.2.16",
@@ -5537,7 +5541,7 @@
               },
               {
                 "version": "0.2.12",
-                "downloads": 1635
+                "downloads": 1636
               },
               {
                 "version": "0.2.11",
@@ -5591,10 +5595,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 5333,
-              "total": 8757
+              "90d": 5367,
+              "total": 8793
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5618,21 +5622,21 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 5951,
-            "total": 10019,
+            "last_month": 5985,
+            "total": 10055,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.3.1",
-                "downloads": 28
+                "downloads": 61
               },
               {
                 "version": "0.3.0",
-                "downloads": 121
+                "downloads": 122
               },
               {
                 "version": "0.2.17",
-                "downloads": 584
+                "downloads": 585
               },
               {
                 "version": "0.2.16",
@@ -5652,7 +5656,7 @@
               },
               {
                 "version": "0.2.12",
-                "downloads": 1737
+                "downloads": 1738
               },
               {
                 "version": "0.2.11",
@@ -5706,10 +5710,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 5951,
-              "total": 10019
+              "90d": 5985,
+              "total": 10055
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5824,7 +5828,7 @@
               "90d": 158,
               "total": 477
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5939,7 +5943,7 @@
               "90d": 99,
               "total": 378
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6054,7 +6058,7 @@
               "90d": 87,
               "total": 376
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6078,21 +6082,21 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 4619,
-            "total": 6033,
+            "last_month": 4653,
+            "total": 6069,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.3.1",
-                "downloads": 16
+                "downloads": 49
               },
               {
                 "version": "0.3.0",
-                "downloads": 107
+                "downloads": 108
               },
               {
                 "version": "0.2.17",
-                "downloads": 550
+                "downloads": 551
               },
               {
                 "version": "0.2.16",
@@ -6112,7 +6116,7 @@
               },
               {
                 "version": "0.2.12",
-                "downloads": 1629
+                "downloads": 1630
               },
               {
                 "version": "0.2.11",
@@ -6166,10 +6170,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 4619,
-              "total": 6033
+              "90d": 4653,
+              "total": 6069
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6388,7 +6392,7 @@
             "windows": {
               "total": 0
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6560,7 +6564,7 @@
             "windows": {
               "total": 29
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6694,7 +6698,7 @@
             "windows": {
               "total": 2
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6805,7 +6809,7 @@
             "windows": {
               "total": 6
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6829,17 +6833,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 4483,
+            "last_month": 4573,
             "total": null,
             "source": "npm",
             "by_version": [],
             "windows": {
               "7d": null,
-              "30d": 4483,
+              "30d": 4573,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6954,13 +6958,13 @@
         "latest_prod_tag": "v0.1.8",
         "latest_any_tag": "v0.1.8",
         "expected_prod_version": "v0.1.8",
-        "commit": "d8f1f8a73107345d44eaa30e721e9ec36b8e6cc5",
+        "commit": "72fd464b72fabe88f4fa528d09fbcbf68e22f98b",
         "latest_prod_tag_at": "2026-09-04T15:59:32Z",
         "latest_release_at": "2026-07-07T13:26:15Z",
         "latest_version_at": "2026-09-04T15:59:32Z",
         "latest_version_source": "tag",
-        "last_commit_at": "2026-12-15T00:53:01Z",
-        "commits_ahead_of_latest_prod_tag": 664
+        "last_commit_at": "2026-12-16T00:45:30Z",
+        "commits_ahead_of_latest_prod_tag": 665
       },
       "rollup": "green",
       "flags": [],
@@ -6999,8 +7003,8 @@
         {
           "file": "pages.yml",
           "conclusion": "success",
-          "created_at": "2026-12-15T00:53:07Z",
-          "head_sha": "d8f1f8a73107345d44eaa30e721e9ec36b8e6cc5"
+          "created_at": "2026-12-16T00:45:36Z",
+          "head_sha": "72fd464b72fabe88f4fa528d09fbcbf68e22f98b"
         }
       ],
       "issues": {
@@ -7014,10 +7018,10 @@
         "open_prs": 1,
         "closed_prs": 0,
         "merged_prs": 0,
-        "size_kb": 2318,
+        "size_kb": 2316,
         "language": "Python",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-15T00:53:02Z",
+        "pushed_at": "2026-12-16T00:45:32Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -7044,7 +7048,7 @@
       },
       "actions_stats": {
         "workflows": 4,
-        "total_runs": 1415,
+        "total_runs": 1417,
         "recent_total": 100,
         "recent_success": 99,
         "recent_failure": 0,
@@ -7052,7 +7056,7 @@
         "dependabot_recent_failure": 0,
         "success_rate": 100.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-15T00:53:07Z"
+        "last_created_at": "2026-12-16T00:45:36Z"
       }
     },
     {
@@ -7096,7 +7100,7 @@
             "windows": {
               "total": 10
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7118,19 +7122,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 0,
-            "last_week": 16,
-            "last_month": 229,
+            "last_day": 18,
+            "last_week": 27,
+            "last_month": 231,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 16,
-              "30d": 229,
+              "7d": 27,
+              "30d": 231,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7306,7 +7310,7 @@
             "windows": {
               "total": 23
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7328,19 +7332,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 2,
-            "last_week": 20,
-            "last_month": 95,
+            "last_day": 22,
+            "last_week": 35,
+            "last_month": 115,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 20,
-              "30d": 95,
+              "7d": 35,
+              "30d": 115,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7513,7 +7517,7 @@
             "windows": {
               "total": 0
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7573,7 +7577,7 @@
         "dependabot_recent_failure": 0,
         "success_rate": 100.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-16T00:33:16Z"
+        "last_created_at": "2026-12-17T00:29:58Z"
       }
     },
     {
@@ -7608,19 +7612,19 @@
           "planned": false,
           "manual": false,
           "downloads": {
-            "last_day": 0,
-            "last_week": 48,
+            "last_day": 2,
+            "last_week": 29,
             "last_month": 582,
             "total": null,
             "source": "pypistats",
             "by_version": [],
             "windows": {
-              "7d": 48,
+              "7d": 29,
               "30d": 582,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7644,17 +7648,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 417,
+            "last_month": 427,
             "total": null,
             "source": "npm",
             "by_version": [],
             "windows": {
               "7d": null,
-              "30d": 417,
+              "30d": 427,
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7729,7 +7733,7 @@
               "90d": 925,
               "total": 925
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7760,7 +7764,7 @@
             "windows": {
               "total": 19
             },
-            "observed_at": "2026-12-16T00:41:03.869817+00:00",
+            "observed_at": "2026-12-17T00:38:25.430600+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7938,8 +7942,8 @@
     }
   ],
   "summary": {
-    "green": 100,
-    "stale": 7,
+    "green": 101,
+    "stale": 6,
     "pending": 5,
     "missing": 0,
     "broken": 0,
@@ -7954,38 +7958,38 @@
     "watchers": 3,
     "open_issues": 1,
     "open_prs": 27,
-    "loc_code": 2769972,
-    "loc_total": 3364567,
-    "tests": 32623,
-    "files": 11153,
-    "workflow_runs": 16780,
-    "downloads_last_month": 114429
+    "loc_code": 2838249,
+    "loc_total": 3428875,
+    "tests": 32583,
+    "files": 11579,
+    "workflow_runs": 16800,
+    "downloads_last_month": 115789
   },
   "visits": {
     "available": true,
     "site": "https://nirs4all.goatcounter.com",
     "windows": {
-      "7d": null,
-      "30d": 751,
-      "365d": 2669,
-      "total": 2669
+      "7d": 98,
+      "30d": 749,
+      "365d": 2683,
+      "total": 2683
     },
     "since": "2026-06-12",
     "pages": [
       {
         "path": "/org",
         "title": "nirs4all | Open-Source NIR Spectroscopy Software for Python and Desktop",
-        "count": 830
+        "count": 832
       },
       {
         "path": "/methods",
         "title": "nirs4all-methods · parity & benchmark explorer",
-        "count": 646
+        "count": 647
       },
       {
         "path": "/datasets",
         "title": "nirs4all-datasets — a citable, reproducible bank of raw NIRS reference datasets",
-        "count": 575
+        "count": 586
       },
       {
         "path": "/formats",
@@ -8029,14 +8033,14 @@
       }
     ],
     "error": null,
-    "observed_at": "2026-12-16T00:41:03.869817+00:00",
+    "observed_at": "2026-12-17T00:38:25.430600+00:00",
     "carried_forward": false
   },
   "search_console": {
     "available": false,
     "site_url": "sc-domain:nirs4all.org",
-    "start_date": "2026-09-15",
-    "end_date": "2026-12-13",
+    "start_date": "2026-09-16",
+    "end_date": "2026-12-14",
     "windows": {},
     "pages": [],
     "queries": [],
@@ -8056,7 +8060,7 @@
     "issues": [],
     "resolved_issues": [],
     "error": null,
-    "observed_at": "2026-12-16T00:41:03.869817+00:00",
+    "observed_at": "2026-12-17T00:38:25.430600+00:00",
     "carried_forward": false
   }
 }
