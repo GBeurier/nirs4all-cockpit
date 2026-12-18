@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-18T00:38:24.860852+00:00",
+  "snapshot_generated_at": "2026-12-18T22:58:26.649479+00:00",
   "counts": {
     "total": 26,
-    "pending": 9,
-    "resolved": 17,
+    "pending": 6,
+    "resolved": 20,
     "blockers": 0,
-    "important": 9,
+    "important": 6,
     "info": 0
   },
   "actions": [
@@ -157,7 +157,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:nirs4all-io published 0.6.0 (status=green)"
+      "check_note": "pypi:nirs4all-io published 0.6.1 (status=green)"
     },
     {
       "id": "pypi-publisher-core",
@@ -176,7 +176,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:nirs4all-core published 0.8.0 (status=green)"
+      "check_note": "pypi:nirs4all-core published 0.9.0 (status=green)"
     },
     {
       "id": "runiverse-core-rebuild",
@@ -198,7 +198,7 @@
         "expect": "green"
       },
       "resolved": true,
-      "check_note": "r-universe:nirs4all current 0.9.0 (status=green)"
+      "check_note": "r-universe:nirs4all current 0.10.0 (status=green)"
     },
     {
       "id": "runiverse-methods-n4m-rebuild",
@@ -257,8 +257,8 @@
         "name": "nirs4allformats",
         "expect": "green"
       },
-      "resolved": false,
-      "check_note": "r-universe:nirs4allformats status=stale version=0.4.0"
+      "resolved": true,
+      "check_note": "r-universe:nirs4allformats current 0.5.0 (status=green)"
     },
     {
       "id": "runiverse-io-rebuild",
@@ -277,8 +277,8 @@
         "name": "nirs4allio",
         "expect": "green"
       },
-      "resolved": false,
-      "check_note": "r-universe:nirs4allio status=stale version=0.4.0"
+      "resolved": true,
+      "check_note": "r-universe:nirs4allio current 0.6.1 (status=green)"
     },
     {
       "id": "runiverse-dagml-data-rebuild",
@@ -297,8 +297,8 @@
         "name": "dagmldata",
         "expect": "green"
       },
-      "resolved": false,
-      "check_note": "r-universe:dagmldata status=stale version=0.2.17"
+      "resolved": true,
+      "check_note": "r-universe:dagmldata current 0.3.1 (status=green)"
     },
     {
       "id": "runiverse-datasets-rebuild",
@@ -470,7 +470,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:dag-ml published 0.10.0 (status=green)"
+      "check_note": "pypi:dag-ml published 0.12.0 (status=green)"
     },
     {
       "id": "pypi-publisher-dag-ml-data",
