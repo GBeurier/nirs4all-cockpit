@@ -211,9 +211,6 @@ groups. Legacy snapshots without an observation date remain explicitly undated.
   datasets and repository metadata/contracts. Benchmarks and papers keep their
   public APIs in their owning repositories. It stays outside core: neutral
   contracts remain the cross-language source of truth.
-- **`nirs4all-tools`** is the Python migration/converter toolkit for legacy
-  workspaces, pipelines and predictions. It is tracked separately because it is
-  an operational cutover surface, not runtime core.
 - **`nirs4all-device`** is tracked as a public Pages app surface for the
   phone/tablet spectrometer workbench. Its Android debug APK remains a CI
   artifact, not a registry or production-store release target.

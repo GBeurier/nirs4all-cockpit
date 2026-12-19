@@ -131,7 +131,6 @@ packages:
 - **dag-ml** (`0.2.7` train) — pypi`dag-ml`; npm`dag-ml-wasm`; crates`dag-ml{,-core,-arrow,-capi,-cli}`.
 - **dag-ml-data** (`0.2.9` train) — pypi`dag-ml-data`; npm`dag-ml-data-wasm`; crates`dag-ml-data{,-core,-arrow,-capi,-cli,-provider}`; r-universe`dagmldata` may lag until rebuild.
 - **nirs4all-providers** (`0.2.10` train) — tracked pypi`nirs4all-providers`; read-side bridge over datasets/repository neutral contracts only.
-- **nirs4all-tools** (`0.0.5` train) — tracked pypi`nirs4all-tools`; migration/converter toolkit outside runtime core.
 - **nirs4all-aom**, **nirs4all-web**, **nirs4all-org**, demo pages and docs deployments are followed through their explicit targets in `ops/targets.yaml`.
 
 ## CLI

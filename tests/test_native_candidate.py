@@ -61,7 +61,6 @@ def test_committed_release_projection_is_canonical_and_precise() -> None:
     assert SNAPSHOT.read_text(encoding="utf-8") == render(value)
     assert value["source"]["commit"] == "d7d62825e5aa5ab5554ec7d084fab29be66acd74"
     assert value["architecture"]["studio_control_plane"] == "rust_only"
-    assert [item["code"] for item in value["migration"]["exit_codes"]] == [0, 10, 20]
     assert value["methods_documentation"]["mapped_pages"] == "209/209"
     assert {row["status"] for row in value["capabilities"]} >= {
         "qualified_local",

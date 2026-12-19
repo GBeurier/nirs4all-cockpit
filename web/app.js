@@ -250,7 +250,7 @@ function isNativeCandidate(candidate) {
   if (functional.work_item !== "SOAK-001" || functional.status !== "complete_functional_campaign_passed" || functional.scope !== "python_21_of_21_and_studio_90_of_90_checks" || functional.release_gate !== true) return false;
   if (!Array.isArray(candidate.components) || !candidate.components.length || !Array.isArray(candidate.capabilities)) return false;
   const componentKeys = candidate.components.map((component) => component && component.key).sort();
-  if (JSON.stringify(componentKeys) !== JSON.stringify(["benchmarks", "core", "dag_ml", "dag_ml_data", "datasets", "formats", "io", "methods", "providers", "python", "repository", "studio", "tools", "ui", "web"])) return false;
+  if (JSON.stringify(componentKeys) !== JSON.stringify(["benchmarks", "core", "dag_ml", "dag_ml_data", "datasets", "formats", "io", "methods", "providers", "python", "repository", "studio", "ui", "web"])) return false;
   return candidate.components.every((component) => {
     if (!component || !/^[0-9a-f]{40}$/.test(component.commit || "") || !/^[0-9a-f]{40}$/.test(component.tree || "")) return false;
     if (["providers", "repository"].includes(component.key)) {

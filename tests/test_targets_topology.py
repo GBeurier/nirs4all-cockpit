@@ -202,9 +202,8 @@ def test_public_snapshot_has_no_channel_display_metadata() -> None:
             assert "channel" not in target
 
 
-def test_python_provider_and_tools_surfaces_are_rc_packages() -> None:
+def test_python_provider_surface_is_rc_package() -> None:
     providers = _package("nirs4all-providers")
-    tools = _package("nirs4all-tools")
 
     assert providers.source_of_truth is not None
     assert providers.source_of_truth.strategy == "python_attr"
@@ -226,17 +225,6 @@ def test_python_provider_and_tools_surfaces_are_rc_packages() -> None:
     assert provider_pages.workflow is not None
     assert provider_pages.workflow.file == "pages.yml"
     assert provider_pages.workflow.danger == "safe"
-
-    assert tools.source_of_truth is not None
-    assert tools.source_of_truth.strategy == "python_attr"
-    assert tools.source_of_truth.path == "src/nirs4all_tools/__init__.py"
-    assert [(target.registry, target.name, target.state) for target in tools.targets] == [
-        ("pypi", "nirs4all-tools", "tracked"),
-        ("github-release", "nirs4all-tools", "tracked"),
-    ]
-    tools_release_reason = next(target.reason or "" for target in tools.targets if target.registry == "github-release")
-    assert "observed release metadata determines the published version" in tools_release_reason
-    assert "carries wheel/sdist fallback assets" in tools_release_reason
 
 
 def test_pages_targets_declare_repo_local_deploy_workflows_when_available() -> None:
@@ -366,7 +354,6 @@ def test_dashboard_marks_missing_visit_rows_untracked() -> None:
 def test_python_registry_descriptions_defer_versions_to_observations() -> None:
     core = _package("nirs4all-core")
     providers = _package("nirs4all-providers")
-    tools = _package("nirs4all-tools")
     benchmarks = _package("nirs4all-benchmarks")
     repository = _package("nirs4all-repository")
 
@@ -381,7 +368,6 @@ def test_python_registry_descriptions_defer_versions_to_observations() -> None:
             for target in providers.targets
             if target.registry == "pypi" and target.name == "nirs4all-providers"
         ),
-        "tools": tools.targets[0].reason or "",
         "benchmarks": next(
             target.reason or ""
             for target in benchmarks.targets
@@ -395,10 +381,9 @@ def test_python_registry_descriptions_defer_versions_to_observations() -> None:
     }
 
     assert "observed registry versions determine publication status" in reasons["core"]
-    for package_id in ("providers", "tools", "repository"):
+    for package_id in ("providers", "repository"):
         assert "observed PyPI metadata determines the published version" in reasons[package_id]
-    for package_id in ("tools", "repository"):
-        assert "GitHub Release also carries wheel/sdist assets" in reasons[package_id]
+    assert "GitHub Release also carries wheel/sdist assets" in reasons["repository"]
     assert "PyPI distributes the published package" in reasons["benchmarks"]
 
     # Publication identities belong in dated observations, rather than in a
@@ -415,7 +400,6 @@ def test_current_pypi_manual_actions_track_resolved_publishers() -> None:
     expected = {
         "pypi-publisher-core": ("nirs4all-core", "v0.3.11"),
         "pypi-publisher-providers": ("nirs4all-providers", "v0.2.10"),
-        "pypi-publisher-tools": ("nirs4all-tools", "v0.0.5"),
         "pypi-publisher-benchmarks": ("nirs4all-benchmarks", "v0.1.6"),
         "pypi-publisher-repository": ("nirs4all-repository", "v0.1.10"),
         "pypi-publisher-dag-ml": ("dag-ml", "v0.2.7"),

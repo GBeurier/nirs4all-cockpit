@@ -57,7 +57,6 @@ PROJECTED_COMPONENT_KEYS = {
     "providers",
     "repository",
     "studio",
-    "tools",
     "ui",
     "web",
 }
@@ -380,7 +379,6 @@ def build_projection(governance_repo: Path, governance_commit: str, workspace_ro
     formats = evidence["formats"]
     io = evidence["io"]
     datasets = evidence["datasets"]
-    tools = evidence["tools"]
     python = evidence["python_strict_profile"]
     studio = evidence["studio"]
     web = evidence["web"]
@@ -513,7 +511,6 @@ def build_projection(governance_repo: Path, governance_commit: str, workspace_ro
             repository="nirs4all-datasets",
             version=datasets["version"],
         ),
-        _identity(tools, key="tools", name="nirs4all-tools", repository="nirs4all-tools", version=tools["version"]),
         _identity(python, key="python", name="nirs4all", repository="nirs4all", version=python_version),
         _identity(
             providers,
@@ -800,16 +797,6 @@ def build_projection(governance_repo: Path, governance_commit: str, workspace_ro
             "release_gate": True,
         },
         "work_item_states": _project_work_item_states(ledger),
-        "migration": {
-            "tool": "nirs4all-tools",
-            "version": tools["version"],
-            "policy": "copy_on_write_dry_run_resume_and_verify",
-            "exit_codes": [
-                {"code": 0, "meaning": "migration complète sans avertissement"},
-                {"code": 10, "meaning": "migration avec avertissements ou éléments opaques préservés"},
-                {"code": 20, "meaning": "entrée non prise en charge; aucune fausse réussite"},
-            ],
-        },
         "methods_documentation": {
             "status": "published_with_v1_train",
             "commit": docs["commit"],
