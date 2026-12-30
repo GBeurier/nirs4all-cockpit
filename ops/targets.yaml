@@ -1013,31 +1013,28 @@ packages:
         reason: "Read the Docs project is active and builds from .readthedocs.yaml"
     version_aliases: {}
 
-  - id: nirs4all-repository
-    repo: nirs4all-repository
-    issues_repo: nirs4all-repository
+  - id: nirs4all-recipes
+    repo: nirs4all-recipes
+    issues_repo: nirs4all-recipes
     source_of_truth:
       strategy: version_file
       path: VERSION
     targets:
       - registry: github-release
-        name: nirs4all-repository
+        name: nirs4all-recipes
         state: tracked
       - registry: pypi
-        name: nirs4all-repository
+        name: nirs4all-recipes
         state: tracked
-        reason: "PyPI distributes the repository package; GitHub Release also carries wheel/sdist assets; observed PyPI metadata determines the published version"
+        reason: "PyPI distributes the Recipes package; GitHub Release also carries wheel/sdist assets; observed PyPI metadata determines the published version"
         workflow:
           file: publish.yml
           trigger: release_published
-          danger: publish
-          publishes_on_dispatch: true
-          inputs:
-            - name: dry_run
-              type: string
-              default: "true"
+          danger: safe
+          publishes_on_dispatch: false
+          inputs: []
       - registry: pages
-        name: nirs4all-repository
+        name: nirs4all-recipes
         state: tracked
         workflow:
           file: deploy-pages.yml

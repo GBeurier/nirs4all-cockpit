@@ -235,7 +235,7 @@ def test_pages_targets_declare_repo_local_deploy_workflows_when_available() -> N
         "nirs4all-device": "pages.yml",
         "nirs4all-cockpit": "pages.yml",
         "nirs4all-benchmarks": "pages.yml",
-        "nirs4all-repository": "deploy-pages.yml",
+        "nirs4all-recipes": "deploy-pages.yml",
     }
 
     for package_id, workflow_file in expected.items():
@@ -355,7 +355,7 @@ def test_python_registry_descriptions_defer_versions_to_observations() -> None:
     core = _package("nirs4all-core")
     providers = _package("nirs4all-providers")
     benchmarks = _package("nirs4all-benchmarks")
-    repository = _package("nirs4all-repository")
+    repository = _package("nirs4all-recipes")
 
     reasons = {
         "core": next(
@@ -376,7 +376,7 @@ def test_python_registry_descriptions_defer_versions_to_observations() -> None:
         "repository": next(
             target.reason or ""
             for target in repository.targets
-            if target.registry == "pypi" and target.name == "nirs4all-repository"
+            if target.registry == "pypi" and target.name == "nirs4all-recipes"
         ),
     }
 
@@ -401,7 +401,6 @@ def test_current_pypi_manual_actions_track_resolved_publishers() -> None:
         "pypi-publisher-core": ("nirs4all-core", "v0.3.11"),
         "pypi-publisher-providers": ("nirs4all-providers", "v0.2.10"),
         "pypi-publisher-benchmarks": ("nirs4all-benchmarks", "v0.1.6"),
-        "pypi-publisher-repository": ("nirs4all-repository", "v0.1.10"),
         "pypi-publisher-dag-ml": ("dag-ml", "v0.2.7"),
         "pypi-publisher-dag-ml-data": ("dag-ml-data", "v0.2.9"),
     }
@@ -431,7 +430,7 @@ def test_studio_windows_rc_smoke_records_completed_local_validation() -> None:
 def test_active_readthedocs_targets_are_tracked_without_manual_activation_actions() -> None:
     actions = {action.id: action for action in load_actions(ROOT / "ops" / "manual-actions.yaml")}
 
-    for package_id in ("nirs4all-benchmarks", "nirs4all-papers", "nirs4all-repository"):
+    for package_id in ("nirs4all-benchmarks", "nirs4all-papers", "nirs4all-recipes"):
         package = _package(package_id)
         readthedocs = next(target for target in package.targets if target.registry == "readthedocs")
         assert readthedocs.state == "tracked"
@@ -765,9 +764,14 @@ def test_current_pypi_manual_actions_match_targets_reasons_and_workflow_inputs()
             declared_inputs = {item["name"] for item in target.workflow.inputs}
             assert set(run_workflow.get("inputs", {})) <= declared_inputs
 
-            if action.id == "pypi-publisher-repository":
-                assert target.workflow.danger == "publish"
-                assert run_workflow.get("inputs") == {"dry_run": "false"}
+    recipes = actions["pypi-publisher-recipes"]
+    assert recipes.status == "done"
+    assert recipes.after_done == []
+    assert recipes.auto_check == {"registry": "pypi", "name": "nirs4all-recipes", "expect": "published"}
+    release = targets[("pypi", "nirs4all-recipes")].workflow
+    assert release.trigger == "release_published"
+    assert not release.publishes_on_dispatch
+    assert release.inputs == []
 
     core = actions["pypi-publisher-core"]
     assert core.after_done == []

@@ -442,7 +442,7 @@ def build_projection(governance_repo: Path, governance_commit: str, workspace_ro
         r'^__version__\s*=\s*"([^"]+)"',
     )
     repository_version = _version_at(
-        workspace_root / "nirs4all-repository",
+        workspace_root / "nirs4all-recipes",
         repository["qualification_commit"],
         "src/nirs4all_repository/_version.py",
         r'^__version__\s*=\s*"([^"]+)"',
