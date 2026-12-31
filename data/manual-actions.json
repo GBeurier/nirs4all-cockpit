@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-30T00:40:06.566271+00:00",
+  "snapshot_generated_at": "2026-12-31T00:38:54.629993+00:00",
   "counts": {
     "total": 25,
     "pending": 8,
@@ -99,7 +99,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "npm:@nirs4all/methods published 1.10.0 (status=green)"
+      "check_note": "npm:@nirs4all/methods published 1.11.0 (status=green)"
     },
     {
       "id": "pypi-publisher-pls4all",
@@ -127,7 +127,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:pls4all published 1.10.0 (status=green)"
+      "check_note": "pypi:pls4all published 1.11.0 (status=green)"
     },
     {
       "id": "pypi-publisher-io",
@@ -157,7 +157,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:nirs4all-io published 0.7.1 (status=green)"
+      "check_note": "pypi:nirs4all-io published 0.8.1 (status=green)"
     },
     {
       "id": "pypi-publisher-core",
@@ -176,7 +176,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:nirs4all-core published 0.10.0 (status=green)"
+      "check_note": "pypi:nirs4all-core published 0.11.2 (status=green)"
     },
     {
       "id": "runiverse-core-rebuild",
@@ -197,8 +197,8 @@
         "name": "nirs4all",
         "expect": "green"
       },
-      "resolved": true,
-      "check_note": "r-universe:nirs4all current 0.11.1 (status=green)"
+      "resolved": false,
+      "check_note": "r-universe:nirs4all status=stale version=0.11.1"
     },
     {
       "id": "runiverse-methods-n4m-rebuild",
@@ -218,7 +218,7 @@
         "expect": "green"
       },
       "resolved": true,
-      "check_note": "r-universe:n4m current 1.10.0 (status=green)"
+      "check_note": "r-universe:n4m current 1.11.0 (status=green)"
     },
     {
       "id": "runiverse-methods-pls4all-rebuild",
@@ -238,7 +238,7 @@
         "expect": "green"
       },
       "resolved": true,
-      "check_note": "r-universe:pls4all current 1.10.0 (status=green)"
+      "check_note": "r-universe:pls4all current 1.11.0 (status=green)"
     },
     {
       "id": "runiverse-formats-rebuild",
@@ -258,7 +258,7 @@
         "expect": "green"
       },
       "resolved": true,
-      "check_note": "r-universe:nirs4allformats current 0.5.0 (status=green)"
+      "check_note": "r-universe:nirs4allformats current 0.6.0 (status=green)"
     },
     {
       "id": "runiverse-io-rebuild",
@@ -278,7 +278,7 @@
         "expect": "green"
       },
       "resolved": false,
-      "check_note": "r-universe:nirs4allio status=stale version=0.6.1"
+      "check_note": "r-universe:nirs4allio status=stale version=0.8.0"
     },
     {
       "id": "runiverse-dagml-data-rebuild",
@@ -297,8 +297,8 @@
         "name": "dagmldata",
         "expect": "green"
       },
-      "resolved": false,
-      "check_note": "r-universe:dagmldata status=stale version=0.3.1"
+      "resolved": true,
+      "check_note": "r-universe:dagmldata current 0.4.0 (status=green)"
     },
     {
       "id": "runiverse-datasets-rebuild",
@@ -320,7 +320,7 @@
         "expect": "green"
       },
       "resolved": true,
-      "check_note": "r-universe:nirs4alldatasets current 0.4.0 (status=green)"
+      "check_note": "r-universe:nirs4alldatasets current 0.5.0 (status=green)"
     },
     {
       "id": "pypi-publisher-providers",
@@ -350,7 +350,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:nirs4all-providers published 0.3.0 (status=green)"
+      "check_note": "pypi:nirs4all-providers published 0.4.0 (status=green)"
     },
     {
       "id": "pypi-publisher-benchmarks",
@@ -380,7 +380,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:nirs4all-benchmarks published 0.1.13 (status=green)"
+      "check_note": "pypi:nirs4all-benchmarks published 0.2.0 (status=green)"
     },
     {
       "id": "pypi-publisher-repository",
@@ -410,7 +410,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:nirs4all-repository published 0.2.0 (status=green)"
+      "check_note": "pypi:nirs4all-repository published 0.2.0 (status=stale)"
     },
     {
       "id": "pypi-publisher-dag-ml",
@@ -440,7 +440,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:dag-ml published 0.12.1 (status=green)"
+      "check_note": "pypi:dag-ml published 0.13.0 (status=green)"
     },
     {
       "id": "pypi-publisher-dag-ml-data",
@@ -470,7 +470,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:dag-ml-data published 0.3.2 (status=green)"
+      "check_note": "pypi:dag-ml-data published 0.4.0 (status=green)"
     },
     {
       "id": "crates-verify-email",
@@ -501,7 +501,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "crates:nirs4all-formats published 0.5.0 (status=green)"
+      "check_note": "crates:nirs4all-formats published 0.6.0 (status=green)"
     },
     {
       "id": "cran-resubmit-n4m-pls4all",
