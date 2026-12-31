@@ -242,7 +242,13 @@ def build_snapshot(
 
 def _reconcile_package(owner: str, pkg: Package, *, no_network: bool, with_traffic: bool = False) -> PackageStatus:
     owner = pkg.owner or owner
-    source_facts = _source_versions(owner, pkg, no_network=no_network)
+    release_target = next((target for target in pkg.targets if target.registry == "github-release"), None)
+    if pkg.scoped_releases and not no_network and release_target is not None:
+        channel_release = _channel_release(owner, pkg, release_target)
+        source_facts = _source_versions(owner, pkg, no_network=False, channel_release=channel_release)
+    else:
+        channel_release = None
+        source_facts = _source_versions(owner, pkg, no_network=no_network)
     manifest = source_facts.get("manifest_version")
     latest_prod = source_facts.get("latest_prod_tag")
     release_version = _tag_version(latest_prod, pkg.tag_prefix) if latest_prod else None
@@ -257,7 +263,14 @@ def _reconcile_package(owner: str, pkg: Package, *, no_network: bool, with_traff
     seen_workflows: set[str] = set()
 
     for tgt in pkg.targets:
-        ts = _reconcile_target(owner, pkg, tgt, expected, no_network=no_network)
+        if channel_release is not None and tgt.registry == "github-release":
+            ts = _reconcile_github_release(owner, pkg, tgt, expected, no_network=False, fact=channel_release)
+        elif channel_release is not None and tgt.registry == "cran":
+            ts = _reconcile_target(owner, pkg, tgt, expected, no_network=False, r_source=bool(
+                channel_release.get("published_version")
+            ))
+        else:
+            ts = _reconcile_target(owner, pkg, tgt, expected, no_network=no_network)
         target_statuses.append(ts)
 
     if not no_network:
@@ -318,7 +331,9 @@ def _declared_workflow_refs(pkg: Package) -> Iterable[WorkflowRef]:
             yield tgt.workflow
 
 
-def _source_versions(owner: str, pkg: Package, *, no_network: bool) -> dict[str, Any]:
+def _source_versions(
+    owner: str, pkg: Package, *, no_network: bool, channel_release: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     """Resolve source-version facts, tag/release dates, latest commit date, and ahead count."""
     empty = {
         "manifest_version": None,
@@ -349,6 +364,13 @@ def _source_versions(owner: str, pkg: Package, *, no_network: bool) -> dict[str,
     tag_names = github.tags(owner, pkg.repo)
     latest_prod = _latest_prod_tag(tag_names, pkg.tag_prefix)
     latest_any = _latest_any_tag(tag_names, pkg.tag_prefix)
+    tag_repo = pkg.repo
+    if latest_prod is None and pkg.legacy_release_repo is not None:
+        legacy_tags = github.tags(owner, pkg.legacy_release_repo)
+        latest_prod = _latest_prod_tag(legacy_tags)
+        latest_any = latest_any or _latest_any_tag(legacy_tags)
+        if latest_prod is not None:
+            tag_repo = pkg.legacy_release_repo
     coordination_commit = None
     coordination_tag_at = None
     release_tag_covers_manifest = bool(
@@ -361,10 +383,14 @@ def _source_versions(owner: str, pkg: Package, *, no_network: bool) -> dict[str,
         coordination_meta = github.tag_fact(owner, pkg.repo, pkg.coordination_tag)
         coordination_tag_at = coordination_meta.get("tagged_at") if coordination_meta else None
         coordination_commit = github.commit_fact(owner, pkg.repo, pkg.coordination_tag)
-    latest_release = github.latest_release(owner, pkg.repo)
-    latest_release_tag = latest_release.get("tag_name") if latest_release else None
-    latest_release_at = latest_release.get("published_at") if latest_release else None
-    tag_meta = github.tag_fact(owner, pkg.repo, latest_prod) if latest_prod else None
+    if pkg.scoped_releases:
+        latest_release = channel_release or {}
+        latest_release_tag = latest_release.get("published_version")
+    else:
+        latest_release = github.latest_release(owner, pkg.repo) or {}
+        latest_release_tag = latest_release.get("tag_name")
+    latest_release_at = latest_release.get("published_at")
+    tag_meta = github.tag_fact(owner, tag_repo, latest_prod) if latest_prod else None
     latest_prod_tag_at = tag_meta.get("tagged_at") if tag_meta else None
     head = github.default_branch_commit(owner, pkg.repo)
     branch = head.get("branch") if head else None
@@ -381,6 +407,7 @@ def _source_versions(owner: str, pkg: Package, *, no_network: bool) -> dict[str,
     return {
         "manifest_version": manifest,
         "latest_prod_tag": latest_prod,
+        "latest_prod_tag_repo": tag_repo if latest_prod else None,
         "latest_any_tag": latest_any,
         "commit": source_commit.get("sha") if source_commit else None,
         "latest_prod_tag_at": latest_prod_tag_at,
@@ -389,7 +416,7 @@ def _source_versions(owner: str, pkg: Package, *, no_network: bool) -> dict[str,
         "latest_version_source": latest_version_source,
         "last_commit_at": source_commit.get("committed_at") if source_commit else None,
         "commits_ahead_of_latest_prod_tag": (
-            github.commits_ahead(owner, pkg.repo, latest_prod, branch) if latest_prod else None
+            github.commits_ahead(owner, pkg.repo, latest_prod, branch) if latest_prod and tag_repo == pkg.repo else None
         ),
     }
 
@@ -437,7 +464,7 @@ def _max_version(tags: list[str], tag_prefix: str = "v") -> str | None:
 
 
 def _reconcile_target(
-    owner: str, pkg: Package, tgt: Target, expected: str | None, *, no_network: bool
+    owner: str, pkg: Package, tgt: Target, expected: str | None, *, no_network: bool, r_source: bool | None = None,
 ) -> TargetStatus:
     excluded = tgt.state == "excluded"
     planned = tgt.state == "planned"
@@ -534,7 +561,9 @@ def _reconcile_target(
     # CRAN submissions awaiting manual review: not on CRAN yet (missing) but the R
     # source tarball is already built and attached to a GitHub Release → pending.
     if state == "missing" and tgt.registry == "cran" and not no_network:
-        if github.release_asset_matches(owner, pkg.repo, rf"^{re.escape(tgt.name)}_.*\.tar\.gz$"):
+        if r_source is None:
+            r_source = github.release_asset_matches(owner, pkg.repo, rf"^{re.escape(tgt.name)}_.*\.tar\.gz$")
+        if r_source:
             state = "pending"
 
     return TargetStatus(
@@ -554,15 +583,30 @@ def _reconcile_target(
     )
 
 
-def _reconcile_github_release(
-    owner: str, pkg: Package, tgt: Target, expected: str | None, *, no_network: bool
-) -> TargetStatus:
-    """Reconcile the GitHub Releases 'registry' from the repo's latest release tag.
+def _channel_release(owner: str, pkg: Package, tgt: Target) -> dict[str, Any]:
+    """Read the selected channel, retaining legacy releases until transitioned."""
+    fact = github.channel_release_fact(
+        owner, pkg.repo, tag_prefix=pkg.tag_prefix,
+        asset_pattern=tgt.release_asset_pattern,
+    )
+    if fact.get("http_status") == 404 and pkg.legacy_release_repo is not None:
+        return github.channel_release_fact(
+            owner, pkg.legacy_release_repo, tag_prefix="v",
+            asset_pattern=tgt.release_asset_pattern,
+        )
+    return fact
 
-    The published version is the ``latest`` (non-draft, non-prerelease) release's
-    ``tag_name``; per-asset download counts are summed into ``downloads.total``.
-    """
-    endpoint = f"https://api.github.com/repos/{owner}/{pkg.repo}/releases/latest"
+
+def _reconcile_github_release(
+    owner: str, pkg: Package, tgt: Target, expected: str | None, *,
+    no_network: bool, fact: dict[str, Any] | None = None,
+) -> TargetStatus:
+    """Reconcile the stable release and asset downloads for the package's channel."""
+    endpoint = f"https://api.github.com/repos/{owner}/{pkg.repo}/releases"
+    if not pkg.scoped_releases:
+        endpoint += "/latest"
+    if fact is not None:
+        endpoint = fact.get("version_endpoint", endpoint)
     evidence = Evidence(version_endpoint=endpoint)
     if no_network:
         return TargetStatus(
@@ -572,11 +616,13 @@ def _reconcile_github_release(
             evidence=evidence, error="no-network",
         )
 
-    fact = github.latest_release_fact(owner, pkg.repo)
+    if fact is None:
+        fact = _channel_release(owner, pkg, tgt) if pkg.scoped_releases else github.latest_release_fact(owner, pkg.repo)
+        evidence.version_endpoint = fact.get("version_endpoint", endpoint)
     raw = fact.get("published_version")
     # Normalise the tag (e.g. "v0.5.3" -> "0.5.3") so it matches the other
     # registries' clean versions and the UI doesn't render a double "v".
-    published = ver.normalize(raw) if raw else None
+    published = ver.normalize(_tag_version(raw, pkg.tag_prefix)) if raw else None
     http_status = fact.get("http_status")
     error = fact.get("error")
     transient = _is_transient(http_status, error)

@@ -364,6 +364,61 @@ def latest_release_fact(owner: str, repo: str) -> dict[str, Any]:
     return {"published_version": None, "http_status": status, "error": error, "asset_downloads": None}
 
 
+def channel_release_fact(
+    owner: str, repo: str, *, tag_prefix: str, asset_pattern: str | None = None,
+) -> dict[str, Any]:
+    """Collect stable releases and downloads belonging to one tag and asset channel."""
+    endpoint = f"{API}/repos/{owner}/{repo}/releases"
+    tag_regex = re.compile(rf"{re.escape(tag_prefix)}([0-9]+\.[0-9]+\.[0-9]+)")
+    asset_regex = re.compile(asset_pattern) if asset_pattern else None
+    facts = []
+    page = 1
+    while True:
+        url = f"{endpoint}?per_page=100&page={page}"
+        status, body, error = _get(url)
+        if status != 200:
+            fallback = _gh_api_json(_gh_endpoint(url))
+            if isinstance(fallback, list):
+                status, body, error = 200, fallback, None
+        if status != 200 or not isinstance(body, list):
+            return {
+                "http_status": 404 if status == 404 else 0,
+                "error": error or f"invalid releases response ({status})",
+                "version_endpoint": endpoint,
+            }
+        for release in body:
+            if not isinstance(release, dict) or release.get("draft") or release.get("prerelease"):
+                continue
+            tag = release.get("tag_name")
+            if not isinstance(tag, str) or (match := tag_regex.fullmatch(tag)) is None:
+                continue
+            assets = [
+                asset for asset in release.get("assets") or []
+                if isinstance(asset, dict) and (asset_regex is None or asset_regex.fullmatch(asset.get("name") or ""))
+            ]
+            if asset_regex is not None and not assets:
+                continue
+            counts = [asset.get("download_count") for asset in assets]
+            facts.append({
+                "published_version": tag,
+                "version_key": tuple(map(int, match[1].split("."))),
+                "published_at": release.get("published_at"),
+                "asset_downloads": sum(counts) if all(isinstance(count, int) for count in counts) else None,
+            })
+        if len(body) < 100:
+            break
+        page += 1
+    if not facts:
+        return {"http_status": 404, "error": None, "version_endpoint": endpoint}
+    latest = max(facts, key=lambda release: release["version_key"])
+    downloads = [release["asset_downloads"] for release in facts]
+    return {
+        "published_version": latest["published_version"], "published_at": latest["published_at"],
+        "http_status": 200, "error": None, "version_endpoint": endpoint,
+        "asset_downloads": sum(downloads) if all(count is not None for count in downloads) else None,
+    }
+
+
 def pages_status(owner: str, repo: str) -> dict[str, Any]:
     """GitHub Pages site status: enabled?, html_url, build status, custom domain.
 
