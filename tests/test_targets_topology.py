@@ -26,36 +26,42 @@ def _package(package_id: str):
     raise AssertionError(f"missing package {package_id}")
 
 
-def test_rc_core_uses_canonical_repo_without_legacy_lite_alias() -> None:
-    package = _package("nirs4all-core")
-
-    assert package.repo == "nirs4all-core"
-    assert package.issues_repo == "nirs4all-core"
-    assert package.coordination_tag == "n4a-v1-rc17-2026.07-refactor"
-    assert package.source_of_truth is not None
-    assert package.source_of_truth.strategy == "cargo_package"
-
-    assert [(workflow.file, workflow.trigger, workflow.danger) for workflow in package.workflows] == [
-        ("release-source.yml", "tag", "safe"),
-        ("release-matlab.yml", "tag", "safe"),
-    ]
-
-    targets = {(target.registry, target.name): target for target in package.targets}
-    assert ("pypi", "nirs4all-lite") not in targets
-    assert targets[("github-release", "nirs4all-core")].state == "tracked"
-    assert targets[("pypi", "nirs4all-core")].state == "tracked"
-    assert targets[("crates", "nirs4all")].state == "tracked"
-    assert targets[("npm", "nirs4all")].state == "tracked"
-    assert ("r-universe", "nirs4all") not in targets
-    assert ("cran", "nirs4all") not in targets
-    core_release_reason = targets[("github-release", "nirs4all-core")].reason or ""
-    core_pypi_reason = targets[("pypi", "nirs4all-core")].reason or ""
-    assert "MATLAB/Octave archive" in core_release_reason
-    assert "R product is owned by nirs4all-r" in core_release_reason
-    assert "SHA256SUMS" in core_release_reason
-    assert "Python wheel/sdist fallback assets" not in core_release_reason
-    assert "Python aggregate distribution" in core_pypi_reason
-
+def test_unified_release_channels_read_independent_version_sources() -> None:
+    channels = {
+        "nirs4all": ("", "python_attr", "nirs4all/__init__.py", {"publish.yml"}),
+        "nirs4all-core": (
+            "core-v", "cargo_package", "core/bindings/rust/nirs4all/Cargo.toml",
+            {"release-crates.yml", "release-source.yml"},
+        ),
+        "nirs4all-core-python": (
+            "core-python-v", "python_pyproject", "core/bindings/python/pyproject.toml", {"release-python.yml"},
+        ),
+        "nirs4all-core-npm": (
+            "npm-v", "npm_package_json", "core/bindings/wasm/package.json", {"release-npm.yml"},
+        ),
+        "nirs4all-core-matlab": (
+            "matlab-v", "version_file", "core/bindings/matlab/VERSION", {"release-matlab.yml"},
+        ),
+        "nirs4all-r": ("r-v", "r_description", "r/DESCRIPTION", {"r-cmd-check.yml"}),
+    }
+    for package_id, (prefix, strategy, path, files) in channels.items():
+        package = _package(package_id)
+        assert package.repo == package.issues_repo == "nirs4all"
+        assert package.tag_prefix == prefix
+        assert package.scoped_releases
+        assert package.source_of_truth is not None
+        assert (package.source_of_truth.strategy, package.source_of_truth.path) == (strategy, path)
+        workflows = [target.workflow for target in package.targets if target.workflow is not None]
+        assert {workflow.file for workflow in workflows} == files
+        assert all(workflow.trigger == "tag" for workflow in workflows)
+        if package_id == "nirs4all":
+            workflow, = workflows
+            assert workflow.danger == "publish"
+            assert workflow.publishes_on_dispatch
+            assert {item["name"] for item in workflow.inputs} == {"release_tag", "publish_release"}
+        else:
+            assert all(workflow.danger == "safe" and not workflow.publishes_on_dispatch for workflow in workflows)
+            assert all(not workflow.inputs for workflow in workflows)
 
 def test_inventory_tracks_no_live_nirs4all_lite_release_alias() -> None:
     targets = _targets()
@@ -71,30 +77,21 @@ def test_inventory_tracks_no_live_nirs4all_lite_release_alias() -> None:
 
 
 def test_core_and_r_product_targets_account_for_distinct_language_surfaces() -> None:
-    package = _package("nirs4all-core")
-
-    targets = {(target.registry, target.name): target for target in package.targets}
-    language_surface_targets = {
-        "python": ("pypi", "nirs4all-core"),
-        "rust": ("crates", "nirs4all"),
-        "javascript_wasm": ("npm", "nirs4all"),
-        "matlab_octave": ("github-release", "nirs4all-core"),
+    channels = {
+        "nirs4all-core": {
+            ("crates", "nirs4all"), ("github-release", "nirs4all-core"), ("readthedocs", "nirs4all-core"),
+        },
+        "nirs4all-core-python": {("pypi", "nirs4all-core")},
+        "nirs4all-core-npm": {("npm", "nirs4all")},
+        "nirs4all-core-matlab": {("github-release", "nirs4all-matlab-octave")},
+        "nirs4all-r": {("r-universe", "nirs4all"), ("github-release", "nirs4all-r"), ("cran", "nirs4all")},
     }
-
-    assert set(language_surface_targets) == {"python", "rust", "javascript_wasm", "matlab_octave"}
-    for key in language_surface_targets.values():
-        assert key in targets
-    assert targets[language_surface_targets["python"]].state == "tracked"
-    for language in ("rust", "javascript_wasm", "matlab_octave"):
-        assert targets[language_surface_targets[language]].state == "tracked"
-    r_product = _package("nirs4all-r")
-    assert r_product.repo == "nirs4all-r"
-    assert r_product.source_of_truth is not None
-    assert r_product.source_of_truth.strategy == "r_description"
-    assert r_product.source_of_truth.path == "DESCRIPTION"
-    assert [(target.registry, target.name, target.state) for target in r_product.targets] == [
-        ("r-universe", "nirs4all", "tracked"), ("cran", "nirs4all", "manual"),
-    ]
+    for package_id, expected in channels.items():
+        package = _package(package_id)
+        assert package.legacy_release_repo == ("nirs4all-r" if package_id == "nirs4all-r" else "nirs4all-core")
+        assert {(target.registry, target.name) for target in package.targets} == expected
+        assert all(target.state == ("manual" if target.registry == "cran" else "tracked")
+                   for target in package.targets)
     owners = [p.id for p in _targets().packages for t in p.targets
               if t.registry == "r-universe" and t.name == "nirs4all"]
     assert owners == ["nirs4all-r"]
@@ -352,7 +349,7 @@ def test_dashboard_marks_missing_visit_rows_untracked() -> None:
 
 
 def test_python_registry_descriptions_defer_versions_to_observations() -> None:
-    core = _package("nirs4all-core")
+    core = _package("nirs4all-core-python")
     providers = _package("nirs4all-providers")
     benchmarks = _package("nirs4all-benchmarks")
     repository = _package("nirs4all-recipes")
@@ -586,7 +583,7 @@ def test_cran_optional_comments_flag_datasets_size_exception() -> None:
     assert "nirs4allformats|nirs4allformats\\.lite" not in script
     assert "24,664,283 bytes" not in script
     assert "exact archive size and any size-exception requirements" in script
-    assert "REPOS=(nirs4all-methods nirs4all-io nirs4all-datasets nirs4all-r)" in script
+    assert "REPOS=(nirs4all-methods nirs4all-io nirs4all-datasets nirs4all)" in script
     assert "sha256sum or shasum is required" in script
     assert 'mv "$SUMS_TMP" "$OUTDIR/SHA256SUMS"' in script
     assert "this script verifies the local file against it" in script

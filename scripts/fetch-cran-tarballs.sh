@@ -22,7 +22,7 @@ OUTDIR="${1:-${N4A_CRAN_OUT:-dist/cran}}"
 # The repos whose Releases carry a CRAN-submission R source tarball. Formats is
 # intentionally absent: current release policy keeps nirs4allformats on
 # R-universe only.
-REPOS=(nirs4all-methods nirs4all-io nirs4all-datasets nirs4all-r)
+REPOS=(nirs4all-methods nirs4all-io nirs4all-datasets nirs4all)
 
 # A CRAN R source tarball is `<Rpkg>_<version>.tar.gz` for these exact package
 # names. The anchored `_[0-9]` after the name (and "no hyphen before the version")
@@ -50,7 +50,24 @@ echo
 
 found=0
 for repo in "${REPOS[@]}"; do
-  tag=$(gh release view -R "$OWNER/$repo" --json tagName --jq .tagName 2>/dev/null || true)
+  if [ "$repo" = nirs4all ]; then
+    # The unified repository also carries unrelated Python and Core releases.
+    tag=$(gh api --paginate --slurp "repos/$OWNER/$repo/releases?per_page=100" --jq '
+      flatten
+      | map(select((.draft or .prerelease) | not)
+            | select(.tag_name | test("^r-v[0-9]+[.][0-9]+[.][0-9]+$"))
+            | select(any(.assets[]?; .name | test("^nirs4all_[0-9.]+[.]tar[.]gz$"))))
+      | sort_by(.tag_name | ltrimstr("r-v") | split(".") | map(tonumber))
+      | last | .tag_name // empty
+    ')
+    # Keep the separately published archive available until the first unified release.
+    if [ -z "$tag" ]; then
+      repo=nirs4all-r
+      tag=$(gh release view -R "$OWNER/$repo" --json tagName --jq .tagName 2>/dev/null || true)
+    fi
+  else
+    tag=$(gh release view -R "$OWNER/$repo" --json tagName --jq .tagName 2>/dev/null || true)
+  fi
   if [ -z "$tag" ]; then
     echo "  ! $repo: no published release — skipped"
     continue

@@ -107,6 +107,7 @@ class PackageSource(BaseModel):
 
     manifest_version: str | None = None
     latest_prod_tag: str | None = None
+    latest_prod_tag_repo: str | None = None
     latest_any_tag: str | None = None
     expected_prod_version: str | None = None
     commit: str | None = None
@@ -417,6 +418,7 @@ class Target(BaseModel):
     state: Literal["tracked", "excluded", "planned", "manual"] = "tracked"
     reason: str | None = None
     workflow: WorkflowRef | None = None
+    release_asset_pattern: str | None = None
 
 
 class Package(BaseModel):
@@ -430,6 +432,8 @@ class Package(BaseModel):
     primary_language: str | None = None
     tag_prefix: str = "v"
     coordination_tag: str | None = None
+    scoped_releases: bool = False
+    legacy_release_repo: str | None = None
     workflows: list[WorkflowRef] = Field(default_factory=list)
     targets: list[Target]
     version_aliases: dict = Field(default_factory=dict)
