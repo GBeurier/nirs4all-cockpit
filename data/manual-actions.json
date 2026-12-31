@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-31T13:38:16.975033+00:00",
+  "snapshot_generated_at": "2026-12-31T17:14:52.210586+00:00",
   "counts": {
     "total": 25,
-    "pending": 7,
-    "resolved": 18,
+    "pending": 6,
+    "resolved": 19,
     "blockers": 0,
-    "important": 7,
+    "important": 6,
     "info": 0
   },
   "actions": [
@@ -176,7 +176,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:nirs4all-core published 0.11.2 (status=green)"
+      "check_note": "pypi:nirs4all-core published 0.11.3 (status=green)"
     },
     {
       "id": "runiverse-core-rebuild",
@@ -198,7 +198,7 @@
         "expect": "green"
       },
       "resolved": true,
-      "check_note": "r-universe:nirs4all current 0.12.0 (status=green)"
+      "check_note": "r-universe:nirs4all current 0.12.1 (status=green)"
     },
     {
       "id": "runiverse-methods-n4m-rebuild",
@@ -319,8 +319,8 @@
         "name": "nirs4alldatasets",
         "expect": "green"
       },
-      "resolved": false,
-      "check_note": "r-universe:nirs4alldatasets status=stale version=0.6.1"
+      "resolved": true,
+      "check_note": "r-universe:nirs4alldatasets current 0.7.0 (status=green)"
     },
     {
       "id": "pypi-publisher-providers",
@@ -429,7 +429,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "pypi:dag-ml published 0.13.0 (status=green)"
+      "check_note": "pypi:dag-ml published 0.13.1 (status=green)"
     },
     {
       "id": "pypi-publisher-dag-ml-data",

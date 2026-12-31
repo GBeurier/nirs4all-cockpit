@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:38:16.975033+00:00",
+  "generated_at": "2026-12-31T17:14:52.210586+00:00",
   "generator": {
     "repo": "GBeurier/nirs4all-cockpit",
     "workflow": "collect.yml",
-    "run_id": "52974431999",
+    "run_id": "53006361392",
     "mode": "ci"
   },
   "packages": [
@@ -13,18 +13,18 @@
       "repo": "nirs4all",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "1.11.0",
-        "latest_prod_tag": "1.11.0",
+        "manifest_version": "1.11.1",
+        "latest_prod_tag": "1.11.1",
         "latest_prod_tag_repo": "nirs4all",
-        "latest_any_tag": "1.11.0",
-        "expected_prod_version": "1.11.0",
-        "commit": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72",
-        "latest_prod_tag_at": "2026-12-30T21:57:55Z",
-        "latest_release_at": "2026-12-31T00:12:36Z",
-        "latest_version_at": "2026-12-31T00:12:36Z",
+        "latest_any_tag": "1.11.1",
+        "expected_prod_version": "1.11.1",
+        "commit": "655b88cbd4c497321e484f3c6d54492d2b871792",
+        "latest_prod_tag_at": "2026-12-31T16:33:59Z",
+        "latest_release_at": "2026-12-31T16:39:38Z",
+        "latest_version_at": "2026-12-31T16:39:38Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-31T10:44:44Z",
-        "commits_ahead_of_latest_prod_tag": 2234
+        "last_commit_at": "2026-12-31T16:39:30Z",
+        "commits_ahead_of_latest_prod_tag": 1
       },
       "rollup": "green",
       "flags": [],
@@ -91,7 +91,7 @@
           "registry": "pypi",
           "name": "nirs4all",
           "reason": "The SDK and reference oracle remain separate from the portable Core aggregate; observed PyPI metadata determines the published version",
-          "published_version": "1.11.0",
+          "published_version": "1.11.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -111,7 +111,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -125,7 +125,7 @@
           "registry": "github-release",
           "name": "nirs4all",
           "reason": "SDK GitHub Releases are tracked separately from package publication and the current source branch",
-          "published_version": "1.11.0",
+          "published_version": "1.11.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -136,13 +136,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 27,
+            "total": 28,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 27
+              "total": 28
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -157,8 +157,8 @@
         {
           "file": "publish.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T11:35:10Z",
-          "head_sha": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72"
+          "created_at": "2026-12-31T16:34:03Z",
+          "head_sha": "87acc0cd602fc6a50ff788a458c905dfe6e8408e"
         }
       ],
       "issues": {
@@ -172,10 +172,10 @@
         "open_prs": 2,
         "closed_prs": 24,
         "merged_prs": 0,
-        "size_kb": 201778,
+        "size_kb": 202053,
         "language": "Rust",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T11:34:39Z",
+        "pushed_at": "2026-12-31T16:39:49Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -184,20 +184,20 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 250651,
-        "loc_comment": 27935,
-        "loc_blank": 28874,
-        "loc_total": 307460,
-        "files": 1268,
-        "tests": 3642,
+        "loc_code": 252468,
+        "loc_comment": 28015,
+        "loc_blank": 29015,
+        "loc_total": 309498,
+        "files": 1286,
+        "tests": 3655,
         "by_language": {
-          "Rust": 146669,
-          "Python": 82991,
-          "JavaScript": 10729,
-          "R": 4143,
-          "MATLAB/Octave": 3372,
-          "Shell": 1244,
-          "TypeScript": 1097,
+          "Rust": 147605,
+          "Python": 83522,
+          "JavaScript": 10932,
+          "R": 4198,
+          "MATLAB/Octave": 3409,
+          "Shell": 1264,
+          "TypeScript": 1132,
           "Go": 279,
           "CSS": 127
         },
@@ -206,15 +206,15 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1833,
+        "total_runs": 1849,
         "recent_total": 95,
-        "recent_success": 93,
-        "recent_failure": 2,
+        "recent_success": 95,
+        "recent_failure": 0,
         "dependabot_recent_total": 5,
         "dependabot_recent_failure": 0,
-        "success_rate": 97.9,
+        "success_rate": 100.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T11:35:19Z"
+        "last_created_at": "2026-12-31T16:40:04Z"
       }
     },
     {
@@ -288,7 +288,7 @@
             "windows": {
               "total": 3584
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -435,7 +435,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -469,7 +469,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -503,7 +503,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -595,7 +595,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -629,7 +629,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -654,13 +654,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 552,
+            "total": 560,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 552
+              "total": 560
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -888,7 +888,7 @@
               "90d": 5337,
               "total": 10542
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1041,7 +1041,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1156,7 +1156,7 @@
               "90d": 5764,
               "total": 7895
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1271,7 +1271,7 @@
               "90d": 5658,
               "total": 7733
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1386,7 +1386,7 @@
               "90d": 152,
               "total": 368
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1501,7 +1501,7 @@
               "90d": 157,
               "total": 374
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1535,7 +1535,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1618,13 +1618,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 606,
+            "total": 609,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 606
+              "total": 609
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1701,10 +1701,10 @@
         "open_prs": 2,
         "closed_prs": 0,
         "merged_prs": 0,
-        "size_kb": 128010,
+        "size_kb": 128113,
         "language": "Rust",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-30T11:19:32Z",
+        "pushed_at": "2026-12-31T16:08:29Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -1821,7 +1821,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1936,7 +1936,7 @@
               "90d": 3489,
               "total": 6445
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2051,7 +2051,7 @@
               "90d": 3334,
               "total": 6185
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2166,7 +2166,7 @@
               "90d": 244,
               "total": 596
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2281,7 +2281,7 @@
               "90d": 253,
               "total": 624
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2315,7 +2315,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2378,7 +2378,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2403,13 +2403,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 909,
+            "total": 912,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 909
+              "total": 912
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2551,7 +2551,7 @@
         "last_commit_at": "2026-12-31T12:50:18Z",
         "commits_ahead_of_latest_prod_tag": 0
       },
-      "rollup": "stale",
+      "rollup": "green",
       "flags": [],
       "targets": [
         {
@@ -2607,7 +2607,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2722,7 +2722,7 @@
               "90d": 415,
               "total": 877
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2837,7 +2837,7 @@
               "90d": 168,
               "total": 436
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2952,7 +2952,7 @@
               "90d": 180,
               "total": 448
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2986,7 +2986,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3000,8 +3000,8 @@
           "registry": "r-universe",
           "name": "nirs4alldatasets",
           "reason": null,
-          "published_version": "0.6.1",
-          "status": "stale",
+          "published_version": "0.7.0",
+          "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
           "former_version": null,
@@ -3049,7 +3049,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3074,13 +3074,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 760,
+            "total": 761,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 760
+              "total": 761
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3157,10 +3157,10 @@
         "open_prs": 4,
         "closed_prs": 6,
         "merged_prs": 0,
-        "size_kb": 367364,
+        "size_kb": 367712,
         "language": "Python",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T13:08:31Z",
+        "pushed_at": "2026-12-31T17:08:23Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -3245,7 +3245,7 @@
             "windows": {
               "total": 2
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3337,7 +3337,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3442,7 +3442,7 @@
             "windows": {
               "total": 6
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3476,7 +3476,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3584,18 +3584,18 @@
       "repo": "nirs4all",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.11.2",
-        "latest_prod_tag": "v0.11.2",
-        "latest_prod_tag_repo": "nirs4all-core",
-        "latest_any_tag": "v0.11.2",
-        "expected_prod_version": "v0.11.2",
-        "commit": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72",
-        "latest_prod_tag_at": "2026-12-30T21:57:53Z",
-        "latest_release_at": "2026-12-30T21:58:20Z",
-        "latest_version_at": "2026-12-30T21:58:20Z",
+        "manifest_version": "0.11.3",
+        "latest_prod_tag": "core-v0.11.3",
+        "latest_prod_tag_repo": "nirs4all",
+        "latest_any_tag": "core-v0.11.3",
+        "expected_prod_version": "0.11.3",
+        "commit": "655b88cbd4c497321e484f3c6d54492d2b871792",
+        "latest_prod_tag_at": "2026-12-31T15:51:45Z",
+        "latest_release_at": "2026-12-31T15:52:32Z",
+        "latest_version_at": "2026-12-31T15:52:32Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-31T10:44:44Z",
-        "commits_ahead_of_latest_prod_tag": null
+        "last_commit_at": "2026-12-31T16:39:30Z",
+        "commits_ahead_of_latest_prod_tag": 11
       },
       "rollup": "green",
       "flags": [],
@@ -3633,7 +3633,7 @@
           "registry": "crates",
           "name": "nirs4all",
           "reason": null,
-          "published_version": "0.11.2",
+          "published_version": "0.11.3",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -3647,6 +3647,10 @@
             "total": 5459,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.11.3",
+                "downloads": 0
+              },
               {
                 "version": "0.11.2",
                 "downloads": 9
@@ -3722,10 +3726,6 @@
               {
                 "version": "0.4.1",
                 "downloads": 35
-              },
-              {
-                "version": "0.4.0",
-                "downloads": 316
               }
             ],
             "windows": {
@@ -3734,7 +3734,7 @@
               "90d": 1645,
               "total": 5459
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3748,7 +3748,7 @@
           "registry": "github-release",
           "name": "nirs4all-core",
           "reason": "Core source archives, checksums and SBOM",
-          "published_version": "0.11.2",
+          "published_version": "0.11.3",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -3759,17 +3759,17 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 222,
+            "total": 2,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 222
+              "total": 2
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
-            "version_endpoint": "https://api.github.com/repos/GBeurier/nirs4all-core/releases",
+            "version_endpoint": "https://api.github.com/repos/GBeurier/nirs4all/releases",
             "archive_endpoint": null,
             "downloads_endpoint": null
           },
@@ -3780,14 +3780,14 @@
         {
           "file": "release-crates.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T11:34:58Z",
-          "head_sha": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72"
+          "created_at": "2026-12-31T15:51:50Z",
+          "head_sha": "9af68db328ee9a5b9ad8277f7fe94a3a0f548f66"
         },
         {
           "file": "release-source.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T11:35:02Z",
-          "head_sha": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72"
+          "created_at": "2026-12-31T15:51:50Z",
+          "head_sha": "9af68db328ee9a5b9ad8277f7fe94a3a0f548f66"
         }
       ],
       "issues": {
@@ -3801,10 +3801,10 @@
         "open_prs": 2,
         "closed_prs": 24,
         "merged_prs": 0,
-        "size_kb": 201778,
+        "size_kb": 202053,
         "language": "Rust",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T11:34:39Z",
+        "pushed_at": "2026-12-31T16:39:49Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -3813,20 +3813,20 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 250651,
-        "loc_comment": 27935,
-        "loc_blank": 28874,
-        "loc_total": 307460,
-        "files": 1268,
-        "tests": 3642,
+        "loc_code": 252468,
+        "loc_comment": 28015,
+        "loc_blank": 29015,
+        "loc_total": 309498,
+        "files": 1286,
+        "tests": 3655,
         "by_language": {
-          "Rust": 146669,
-          "Python": 82991,
-          "JavaScript": 10729,
-          "R": 4143,
-          "MATLAB/Octave": 3372,
-          "Shell": 1244,
-          "TypeScript": 1097,
+          "Rust": 147605,
+          "Python": 83522,
+          "JavaScript": 10932,
+          "R": 4198,
+          "MATLAB/Octave": 3409,
+          "Shell": 1264,
+          "TypeScript": 1132,
           "Go": 279,
           "CSS": 127
         },
@@ -3835,15 +3835,15 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1833,
+        "total_runs": 1849,
         "recent_total": 95,
-        "recent_success": 93,
-        "recent_failure": 2,
+        "recent_success": 95,
+        "recent_failure": 0,
         "dependabot_recent_total": 5,
         "dependabot_recent_failure": 0,
-        "success_rate": 97.9,
+        "success_rate": 100.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T11:35:19Z"
+        "last_created_at": "2026-12-31T16:40:04Z"
       }
     },
     {
@@ -3851,18 +3851,18 @@
       "repo": "nirs4all",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.11.2",
-        "latest_prod_tag": "v0.11.2",
-        "latest_prod_tag_repo": "nirs4all-core",
-        "latest_any_tag": "v0.11.2",
-        "expected_prod_version": "v0.11.2",
-        "commit": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72",
-        "latest_prod_tag_at": "2026-12-30T21:57:53Z",
+        "manifest_version": "0.11.3",
+        "latest_prod_tag": "core-python-v0.11.3",
+        "latest_prod_tag_repo": "nirs4all",
+        "latest_any_tag": "core-python-v0.11.3",
+        "expected_prod_version": "0.11.3",
+        "commit": "655b88cbd4c497321e484f3c6d54492d2b871792",
+        "latest_prod_tag_at": "2026-12-31T15:51:45Z",
         "latest_release_at": null,
-        "latest_version_at": "2026-12-30T21:57:53Z",
+        "latest_version_at": "2026-12-31T15:51:45Z",
         "latest_version_source": "tag",
-        "last_commit_at": "2026-12-31T10:44:44Z",
-        "commits_ahead_of_latest_prod_tag": null
+        "last_commit_at": "2026-12-31T16:39:30Z",
+        "commits_ahead_of_latest_prod_tag": 11
       },
       "rollup": "green",
       "flags": [],
@@ -3871,7 +3871,7 @@
           "registry": "pypi",
           "name": "nirs4all-core",
           "reason": "Core Python aggregate distribution; observed registry versions determine publication status",
-          "published_version": "0.11.2",
+          "published_version": "0.11.3",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -3891,7 +3891,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3906,8 +3906,8 @@
         {
           "file": "release-python.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T11:34:51Z",
-          "head_sha": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72"
+          "created_at": "2026-12-31T15:51:50Z",
+          "head_sha": "9af68db328ee9a5b9ad8277f7fe94a3a0f548f66"
         }
       ],
       "issues": {
@@ -3921,10 +3921,10 @@
         "open_prs": 2,
         "closed_prs": 24,
         "merged_prs": 0,
-        "size_kb": 201778,
+        "size_kb": 202053,
         "language": "Python",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T11:34:39Z",
+        "pushed_at": "2026-12-31T16:39:49Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -3933,20 +3933,20 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 250651,
-        "loc_comment": 27935,
-        "loc_blank": 28874,
-        "loc_total": 307460,
-        "files": 1268,
-        "tests": 3642,
+        "loc_code": 252468,
+        "loc_comment": 28015,
+        "loc_blank": 29015,
+        "loc_total": 309498,
+        "files": 1286,
+        "tests": 3655,
         "by_language": {
-          "Rust": 146669,
-          "Python": 82991,
-          "JavaScript": 10729,
-          "R": 4143,
-          "MATLAB/Octave": 3372,
-          "Shell": 1244,
-          "TypeScript": 1097,
+          "Rust": 147605,
+          "Python": 83522,
+          "JavaScript": 10932,
+          "R": 4198,
+          "MATLAB/Octave": 3409,
+          "Shell": 1264,
+          "TypeScript": 1132,
           "Go": 279,
           "CSS": 127
         },
@@ -3955,15 +3955,15 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1833,
+        "total_runs": 1849,
         "recent_total": 95,
-        "recent_success": 93,
-        "recent_failure": 2,
+        "recent_success": 95,
+        "recent_failure": 0,
         "dependabot_recent_total": 5,
         "dependabot_recent_failure": 0,
-        "success_rate": 97.9,
+        "success_rate": 100.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T11:35:19Z"
+        "last_created_at": "2026-12-31T16:40:04Z"
       }
     },
     {
@@ -3971,18 +3971,18 @@
       "repo": "nirs4all",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.11.2",
-        "latest_prod_tag": "v0.11.2",
-        "latest_prod_tag_repo": "nirs4all-core",
-        "latest_any_tag": "v0.11.2",
-        "expected_prod_version": "v0.11.2",
-        "commit": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72",
-        "latest_prod_tag_at": "2026-12-30T21:57:53Z",
+        "manifest_version": "0.11.3",
+        "latest_prod_tag": "npm-v0.11.3",
+        "latest_prod_tag_repo": "nirs4all",
+        "latest_any_tag": "npm-v0.11.3",
+        "expected_prod_version": "0.11.3",
+        "commit": "655b88cbd4c497321e484f3c6d54492d2b871792",
+        "latest_prod_tag_at": "2026-12-31T15:51:46Z",
         "latest_release_at": null,
-        "latest_version_at": "2026-12-30T21:57:53Z",
+        "latest_version_at": "2026-12-31T15:51:46Z",
         "latest_version_source": "tag",
-        "last_commit_at": "2026-12-31T10:44:44Z",
-        "commits_ahead_of_latest_prod_tag": null
+        "last_commit_at": "2026-12-31T16:39:30Z",
+        "commits_ahead_of_latest_prod_tag": 11
       },
       "rollup": "green",
       "flags": [],
@@ -3991,7 +3991,7 @@
           "registry": "npm",
           "name": "nirs4all",
           "reason": null,
-          "published_version": "0.11.2",
+          "published_version": "0.11.3",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4011,7 +4011,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4026,8 +4026,8 @@
         {
           "file": "release-npm.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T11:34:55Z",
-          "head_sha": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72"
+          "created_at": "2026-12-31T15:51:49Z",
+          "head_sha": "9af68db328ee9a5b9ad8277f7fe94a3a0f548f66"
         }
       ],
       "issues": {
@@ -4041,10 +4041,10 @@
         "open_prs": 2,
         "closed_prs": 24,
         "merged_prs": 0,
-        "size_kb": 201778,
+        "size_kb": 202053,
         "language": "JavaScript",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T11:34:39Z",
+        "pushed_at": "2026-12-31T16:39:49Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -4053,20 +4053,20 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 250651,
-        "loc_comment": 27935,
-        "loc_blank": 28874,
-        "loc_total": 307460,
-        "files": 1268,
-        "tests": 3642,
+        "loc_code": 252468,
+        "loc_comment": 28015,
+        "loc_blank": 29015,
+        "loc_total": 309498,
+        "files": 1286,
+        "tests": 3655,
         "by_language": {
-          "Rust": 146669,
-          "Python": 82991,
-          "JavaScript": 10729,
-          "R": 4143,
-          "MATLAB/Octave": 3372,
-          "Shell": 1244,
-          "TypeScript": 1097,
+          "Rust": 147605,
+          "Python": 83522,
+          "JavaScript": 10932,
+          "R": 4198,
+          "MATLAB/Octave": 3409,
+          "Shell": 1264,
+          "TypeScript": 1132,
           "Go": 279,
           "CSS": 127
         },
@@ -4075,15 +4075,15 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1833,
+        "total_runs": 1849,
         "recent_total": 95,
-        "recent_success": 93,
-        "recent_failure": 2,
+        "recent_success": 95,
+        "recent_failure": 0,
         "dependabot_recent_total": 5,
         "dependabot_recent_failure": 0,
-        "success_rate": 97.9,
+        "success_rate": 100.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T11:35:19Z"
+        "last_created_at": "2026-12-31T16:40:04Z"
       }
     },
     {
@@ -4091,18 +4091,18 @@
       "repo": "nirs4all",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.11.2",
-        "latest_prod_tag": "v0.11.2",
-        "latest_prod_tag_repo": "nirs4all-core",
-        "latest_any_tag": "v0.11.2",
-        "expected_prod_version": "v0.11.2",
-        "commit": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72",
-        "latest_prod_tag_at": "2026-12-30T21:57:53Z",
-        "latest_release_at": "2026-12-30T21:58:20Z",
-        "latest_version_at": "2026-12-30T21:58:20Z",
+        "manifest_version": "0.11.3",
+        "latest_prod_tag": "matlab-v0.11.3",
+        "latest_prod_tag_repo": "nirs4all",
+        "latest_any_tag": "matlab-v0.11.3",
+        "expected_prod_version": "0.11.3",
+        "commit": "655b88cbd4c497321e484f3c6d54492d2b871792",
+        "latest_prod_tag_at": "2026-12-31T15:51:51Z",
+        "latest_release_at": "2026-12-31T15:52:19Z",
+        "latest_version_at": "2026-12-31T15:52:19Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-31T10:44:44Z",
-        "commits_ahead_of_latest_prod_tag": null
+        "last_commit_at": "2026-12-31T16:39:30Z",
+        "commits_ahead_of_latest_prod_tag": 11
       },
       "rollup": "green",
       "flags": [],
@@ -4111,7 +4111,7 @@
           "registry": "github-release",
           "name": "nirs4all-matlab-octave",
           "reason": "MATLAB and Octave ZIP archive",
-          "published_version": "0.11.2",
+          "published_version": "0.11.3",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4122,17 +4122,17 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 102,
+            "total": 4,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 102
+              "total": 4
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
-            "version_endpoint": "https://api.github.com/repos/GBeurier/nirs4all-core/releases",
+            "version_endpoint": "https://api.github.com/repos/GBeurier/nirs4all/releases",
             "archive_endpoint": null,
             "downloads_endpoint": null
           },
@@ -4143,8 +4143,8 @@
         {
           "file": "release-matlab.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T11:35:06Z",
-          "head_sha": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72"
+          "created_at": "2026-12-31T15:51:55Z",
+          "head_sha": "9af68db328ee9a5b9ad8277f7fe94a3a0f548f66"
         }
       ],
       "issues": {
@@ -4158,10 +4158,10 @@
         "open_prs": 2,
         "closed_prs": 24,
         "merged_prs": 0,
-        "size_kb": 201778,
+        "size_kb": 202053,
         "language": "MATLAB",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T11:34:39Z",
+        "pushed_at": "2026-12-31T16:39:49Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -4170,20 +4170,20 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 250651,
-        "loc_comment": 27935,
-        "loc_blank": 28874,
-        "loc_total": 307460,
-        "files": 1268,
-        "tests": 3642,
+        "loc_code": 252468,
+        "loc_comment": 28015,
+        "loc_blank": 29015,
+        "loc_total": 309498,
+        "files": 1286,
+        "tests": 3655,
         "by_language": {
-          "Rust": 146669,
-          "Python": 82991,
-          "JavaScript": 10729,
-          "R": 4143,
-          "MATLAB/Octave": 3372,
-          "Shell": 1244,
-          "TypeScript": 1097,
+          "Rust": 147605,
+          "Python": 83522,
+          "JavaScript": 10932,
+          "R": 4198,
+          "MATLAB/Octave": 3409,
+          "Shell": 1264,
+          "TypeScript": 1132,
           "Go": 279,
           "CSS": 127
         },
@@ -4192,15 +4192,15 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1833,
+        "total_runs": 1849,
         "recent_total": 95,
-        "recent_success": 93,
-        "recent_failure": 2,
+        "recent_success": 95,
+        "recent_failure": 0,
         "dependabot_recent_total": 5,
         "dependabot_recent_failure": 0,
-        "success_rate": 97.9,
+        "success_rate": 100.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T11:35:19Z"
+        "last_created_at": "2026-12-31T16:40:04Z"
       }
     },
     {
@@ -4208,18 +4208,18 @@
       "repo": "nirs4all",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.12.0",
-        "latest_prod_tag": "v0.12.0",
-        "latest_prod_tag_repo": "nirs4all-r",
-        "latest_any_tag": "v0.12.0",
-        "expected_prod_version": "v0.12.0",
-        "commit": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72",
-        "latest_prod_tag_at": "2026-12-30T21:57:52Z",
-        "latest_release_at": "2026-12-31T00:18:46Z",
-        "latest_version_at": "2026-12-31T00:18:46Z",
+        "manifest_version": "0.12.1",
+        "latest_prod_tag": "r-v0.12.1",
+        "latest_prod_tag_repo": "nirs4all",
+        "latest_any_tag": "r-v0.12.1",
+        "expected_prod_version": "0.12.1",
+        "commit": "655b88cbd4c497321e484f3c6d54492d2b871792",
+        "latest_prod_tag_at": "2026-12-31T15:51:52Z",
+        "latest_release_at": "2026-12-31T16:07:32Z",
+        "latest_version_at": "2026-12-31T16:07:32Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-31T10:44:44Z",
-        "commits_ahead_of_latest_prod_tag": null
+        "last_commit_at": "2026-12-31T16:39:30Z",
+        "commits_ahead_of_latest_prod_tag": 11
       },
       "rollup": "green",
       "flags": [],
@@ -4228,7 +4228,7 @@
           "registry": "github-release",
           "name": "nirs4all-r",
           "reason": "Validated R source archive for registry submission",
-          "published_version": "0.12.0",
+          "published_version": "0.12.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4239,17 +4239,17 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 30,
+            "total": 2,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 30
+              "total": 2
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
-            "version_endpoint": "https://api.github.com/repos/GBeurier/nirs4all-r/releases",
+            "version_endpoint": "https://api.github.com/repos/GBeurier/nirs4all/releases",
             "archive_endpoint": null,
             "downloads_endpoint": null
           },
@@ -4259,7 +4259,7 @@
           "registry": "r-universe",
           "name": "nirs4all",
           "reason": "R-universe source availability, binary platform qualification and CRAN submission are separate observations",
-          "published_version": "0.12.0",
+          "published_version": "0.12.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4308,7 +4308,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4323,8 +4323,8 @@
         {
           "file": "r-cmd-check.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T11:35:19Z",
-          "head_sha": "e57fbcb54f72b9f8811dbb30cc1766fd1395af72"
+          "created_at": "2026-12-31T16:39:51Z",
+          "head_sha": "655b88cbd4c497321e484f3c6d54492d2b871792"
         }
       ],
       "issues": {
@@ -4338,10 +4338,10 @@
         "open_prs": 2,
         "closed_prs": 24,
         "merged_prs": 0,
-        "size_kb": 201778,
+        "size_kb": 202053,
         "language": "R",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T11:34:39Z",
+        "pushed_at": "2026-12-31T16:39:49Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -4350,20 +4350,20 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 250651,
-        "loc_comment": 27935,
-        "loc_blank": 28874,
-        "loc_total": 307460,
-        "files": 1268,
-        "tests": 3642,
+        "loc_code": 252468,
+        "loc_comment": 28015,
+        "loc_blank": 29015,
+        "loc_total": 309498,
+        "files": 1286,
+        "tests": 3655,
         "by_language": {
-          "Rust": 146669,
-          "Python": 82991,
-          "JavaScript": 10729,
-          "R": 4143,
-          "MATLAB/Octave": 3372,
-          "Shell": 1244,
-          "TypeScript": 1097,
+          "Rust": 147605,
+          "Python": 83522,
+          "JavaScript": 10932,
+          "R": 4198,
+          "MATLAB/Octave": 3409,
+          "Shell": 1264,
+          "TypeScript": 1132,
           "Go": 279,
           "CSS": 127
         },
@@ -4372,15 +4372,15 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1833,
+        "total_runs": 1849,
         "recent_total": 95,
-        "recent_success": 93,
-        "recent_failure": 2,
+        "recent_success": 95,
+        "recent_failure": 0,
         "dependabot_recent_total": 5,
         "dependabot_recent_failure": 0,
-        "success_rate": 97.9,
+        "success_rate": 100.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T11:35:19Z"
+        "last_created_at": "2026-12-31T16:40:04Z"
       }
     },
     {
@@ -4428,7 +4428,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4573,7 +4573,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4686,7 +4686,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4759,17 +4759,17 @@
       "repo": "dag-ml",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.13.0",
-        "latest_prod_tag": "v0.13.0",
+        "manifest_version": "0.13.1",
+        "latest_prod_tag": "v0.13.1",
         "latest_prod_tag_repo": "dag-ml",
-        "latest_any_tag": "v0.13.0",
-        "expected_prod_version": "v0.13.0",
-        "commit": "707138fbca1a99f82ba74a10af4c21f22b3d2a3f",
-        "latest_prod_tag_at": "2026-12-30T11:23:49Z",
-        "latest_release_at": "2026-12-30T12:05:03Z",
-        "latest_version_at": "2026-12-30T12:05:03Z",
+        "latest_any_tag": "v0.13.1",
+        "expected_prod_version": "v0.13.1",
+        "commit": "bcee2a873537ac2422aa5969e12a28a9c1db3634",
+        "latest_prod_tag_at": "2026-12-31T14:10:42Z",
+        "latest_release_at": "2026-12-31T14:35:06Z",
+        "latest_version_at": "2026-12-31T14:35:06Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-30T11:02:12Z",
+        "last_commit_at": "2026-12-31T13:53:49Z",
         "commits_ahead_of_latest_prod_tag": 0
       },
       "rollup": "green",
@@ -4808,7 +4808,7 @@
           "registry": "pypi",
           "name": "dag-ml",
           "reason": "Standalone DAG-ML Python binding; observed PyPI metadata determines the published version separately from the current source branch",
-          "published_version": "0.13.0",
+          "published_version": "0.13.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4828,7 +4828,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4842,7 +4842,7 @@
           "registry": "npm",
           "name": "dag-ml-wasm",
           "reason": "Standalone DAG-ML JavaScript/WASM binding; observed npm versions determine publication status",
-          "published_version": "0.13.0",
+          "published_version": "0.13.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4862,7 +4862,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4876,7 +4876,7 @@
           "registry": "crates",
           "name": "dag-ml",
           "reason": null,
-          "published_version": "0.13.0",
+          "published_version": "0.13.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -4890,6 +4890,10 @@
             "total": 7701,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.13.1",
+                "downloads": 0
+              },
               {
                 "version": "0.13.0",
                 "downloads": 229
@@ -4965,10 +4969,6 @@
               {
                 "version": "0.3.40",
                 "downloads": 16
-              },
-              {
-                "version": "0.3.39",
-                "downloads": 143
               }
             ],
             "windows": {
@@ -4977,7 +4977,7 @@
               "90d": 2651,
               "total": 7701
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4991,7 +4991,7 @@
           "registry": "crates",
           "name": "dag-ml-core",
           "reason": null,
-          "published_version": "0.13.0",
+          "published_version": "0.13.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -5005,6 +5005,10 @@
             "total": 10405,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.13.1",
+                "downloads": 0
+              },
               {
                 "version": "0.13.0",
                 "downloads": 250
@@ -5080,10 +5084,6 @@
               {
                 "version": "0.3.40",
                 "downloads": 36
-              },
-              {
-                "version": "0.3.39",
-                "downloads": 156
               }
             ],
             "windows": {
@@ -5092,7 +5092,7 @@
               "90d": 4463,
               "total": 10405
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5106,7 +5106,7 @@
           "registry": "crates",
           "name": "dag-ml-arrow",
           "reason": null,
-          "published_version": "0.13.0",
+          "published_version": "0.13.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -5120,6 +5120,10 @@
             "total": 1154,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.13.1",
+                "downloads": 0
+              },
               {
                 "version": "0.13.0",
                 "downloads": 15
@@ -5195,10 +5199,6 @@
               {
                 "version": "0.3.40",
                 "downloads": 18
-              },
-              {
-                "version": "0.3.39",
-                "downloads": 15
               }
             ],
             "windows": {
@@ -5207,7 +5207,7 @@
               "90d": 421,
               "total": 1154
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5221,7 +5221,7 @@
           "registry": "crates",
           "name": "dag-ml-capi",
           "reason": null,
-          "published_version": "0.13.0",
+          "published_version": "0.13.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -5236,6 +5236,10 @@
             "source": "crates.io",
             "by_version": [
               {
+                "version": "0.13.1",
+                "downloads": 0
+              },
+              {
                 "version": "0.13.0",
                 "downloads": 2
               },
@@ -5310,10 +5314,6 @@
               {
                 "version": "0.3.40",
                 "downloads": 11
-              },
-              {
-                "version": "0.3.39",
-                "downloads": 11
               }
             ],
             "windows": {
@@ -5322,7 +5322,7 @@
               "90d": 236,
               "total": 875
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5336,7 +5336,7 @@
           "registry": "crates",
           "name": "dag-ml-cli",
           "reason": null,
-          "published_version": "0.13.0",
+          "published_version": "0.13.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -5350,6 +5350,10 @@
             "total": 961,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.13.1",
+                "downloads": 0
+              },
               {
                 "version": "0.13.0",
                 "downloads": 12
@@ -5425,10 +5429,6 @@
               {
                 "version": "0.3.40",
                 "downloads": 14
-              },
-              {
-                "version": "0.3.39",
-                "downloads": 11
               }
             ],
             "windows": {
@@ -5437,7 +5437,7 @@
               "90d": 270,
               "total": 961
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5451,7 +5451,7 @@
           "registry": "r-universe",
           "name": "dagml",
           "reason": "Standalone DAG-ML R binding; R-universe source availability and binary platform build status are separate observations",
-          "published_version": "0.13.0",
+          "published_version": "0.13.1",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -5481,14 +5481,14 @@
         {
           "file": "release-python.yml",
           "conclusion": "success",
-          "created_at": "2026-12-30T11:23:53Z",
-          "head_sha": "707138fbca1a99f82ba74a10af4c21f22b3d2a3f"
+          "created_at": "2026-12-31T14:10:45Z",
+          "head_sha": "bcee2a873537ac2422aa5969e12a28a9c1db3634"
         },
         {
           "file": "release-npm.yml",
           "conclusion": "success",
-          "created_at": "2026-12-30T11:23:53Z",
-          "head_sha": "707138fbca1a99f82ba74a10af4c21f22b3d2a3f"
+          "created_at": "2026-12-31T14:10:45Z",
+          "head_sha": "bcee2a873537ac2422aa5969e12a28a9c1db3634"
         }
       ],
       "issues": {
@@ -5502,10 +5502,10 @@
         "open_prs": 3,
         "closed_prs": 1,
         "merged_prs": 0,
-        "size_kb": 618665,
+        "size_kb": 618784,
         "language": "Rust",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-30T12:39:03Z",
+        "pushed_at": "2026-12-31T14:55:08Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -5514,14 +5514,14 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 338549,
-        "loc_comment": 15195,
-        "loc_blank": 17806,
-        "loc_total": 371550,
-        "files": 508,
-        "tests": 2561,
+        "loc_code": 339109,
+        "loc_comment": 15216,
+        "loc_blank": 17832,
+        "loc_total": 372157,
+        "files": 511,
+        "tests": 2568,
         "by_language": {
-          "Rust": 273106,
+          "Rust": 273666,
           "Python": 56065,
           "R": 2749,
           "JavaScript": 2676,
@@ -5537,15 +5537,15 @@
       },
       "actions_stats": {
         "workflows": 9,
-        "total_runs": 1196,
+        "total_runs": 1201,
         "recent_total": 78,
-        "recent_success": 73,
-        "recent_failure": 4,
+        "recent_success": 74,
+        "recent_failure": 3,
         "dependabot_recent_total": 22,
         "dependabot_recent_failure": 0,
-        "success_rate": 94.8,
+        "success_rate": 96.1,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-30T12:23:04Z"
+        "last_created_at": "2026-12-31T14:55:10Z"
       }
     },
     {
@@ -5622,7 +5622,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5656,7 +5656,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5800,7 +5800,7 @@
               "90d": 3977,
               "total": 9426
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5915,7 +5915,7 @@
               "90d": 4604,
               "total": 10797
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6030,7 +6030,7 @@
               "90d": 150,
               "total": 497
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6145,7 +6145,7 @@
               "90d": 91,
               "total": 385
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6260,7 +6260,7 @@
               "90d": 79,
               "total": 384
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6375,7 +6375,7 @@
               "90d": 4254,
               "total": 6777
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6463,13 +6463,13 @@
         "latest_prod_tag_repo": "nirs4all-org",
         "latest_any_tag": "v1.1.2",
         "expected_prod_version": "v1.1.2",
-        "commit": "9779c898357178382eb3fdcd2f349e16ff95cd23",
+        "commit": "41c00b435c1c8189fc3cfe4993c1701f6c8db7cb",
         "latest_prod_tag_at": "2026-12-31T00:36:50Z",
         "latest_release_at": "2026-12-31T00:43:05Z",
         "latest_version_at": "2026-12-31T00:43:05Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-31T10:46:09Z",
-        "commits_ahead_of_latest_prod_tag": 1
+        "last_commit_at": "2026-12-31T16:21:20Z",
+        "commits_ahead_of_latest_prod_tag": 3
       },
       "rollup": "green",
       "flags": [],
@@ -6516,10 +6516,10 @@
         "open_prs": 0,
         "closed_prs": 0,
         "merged_prs": 0,
-        "size_kb": 58813,
+        "size_kb": 58904,
         "language": "HTML",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T11:35:10Z",
+        "pushed_at": "2026-12-31T16:40:00Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -6528,15 +6528,15 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 6632,
+        "loc_code": 6653,
         "loc_comment": 20,
-        "loc_blank": 327,
-        "loc_total": 6979,
+        "loc_blank": 328,
+        "loc_total": 7001,
         "files": 10,
-        "tests": 25,
+        "tests": 26,
         "by_language": {
-          "HTML": 5349,
-          "Python": 1226,
+          "HTML": 5356,
+          "Python": 1240,
           "JavaScript": 57
         },
         "coverage_pct": null,
@@ -6544,15 +6544,15 @@
       },
       "actions_stats": {
         "workflows": 4,
-        "total_runs": 340,
-        "recent_total": 47,
-        "recent_success": 45,
+        "total_runs": 343,
+        "recent_total": 48,
+        "recent_success": 46,
         "recent_failure": 2,
-        "dependabot_recent_total": 53,
+        "dependabot_recent_total": 52,
         "dependabot_recent_failure": 0,
-        "success_rate": 95.7,
+        "success_rate": 95.8,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T11:35:12Z"
+        "last_created_at": "2026-12-31T16:40:03Z"
       }
     },
     {
@@ -6597,7 +6597,7 @@
             "windows": {
               "total": 0
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6770,7 +6770,7 @@
             "windows": {
               "total": 29
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6905,7 +6905,7 @@
             "windows": {
               "total": 2
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7017,7 +7017,7 @@
             "windows": {
               "total": 6
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7051,7 +7051,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7167,13 +7167,13 @@
         "latest_prod_tag_repo": "nirs4all-cockpit",
         "latest_any_tag": "v0.1.8",
         "expected_prod_version": "v0.1.8",
-        "commit": "4006f2c582c75ee7e28569eb7e4281323170c75f",
+        "commit": "0a406447af1f394b9fc306c017ce5724e942ee32",
         "latest_prod_tag_at": "2026-09-04T15:59:32Z",
         "latest_release_at": "2026-07-07T13:26:15Z",
         "latest_version_at": "2026-09-04T15:59:32Z",
         "latest_version_source": "tag",
-        "last_commit_at": "2026-12-31T12:55:09Z",
-        "commits_ahead_of_latest_prod_tag": 694
+        "last_commit_at": "2026-12-31T13:42:50Z",
+        "commits_ahead_of_latest_prod_tag": 695
       },
       "rollup": "green",
       "flags": [],
@@ -7212,8 +7212,8 @@
         {
           "file": "pages.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T12:55:17Z",
-          "head_sha": "4006f2c582c75ee7e28569eb7e4281323170c75f"
+          "created_at": "2026-12-31T13:42:56Z",
+          "head_sha": "0a406447af1f394b9fc306c017ce5724e942ee32"
         }
       ],
       "issues": {
@@ -7227,10 +7227,10 @@
         "open_prs": 1,
         "closed_prs": 0,
         "merged_prs": 0,
-        "size_kb": 2193,
+        "size_kb": 2227,
         "language": "Python",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T12:55:10Z",
+        "pushed_at": "2026-12-31T13:42:51Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -7257,7 +7257,7 @@
       },
       "actions_stats": {
         "workflows": 4,
-        "total_runs": 1473,
+        "total_runs": 1475,
         "recent_total": 100,
         "recent_success": 96,
         "recent_failure": 2,
@@ -7265,7 +7265,7 @@
         "dependabot_recent_failure": 0,
         "success_rate": 98.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T12:55:17Z"
+        "last_created_at": "2026-12-31T13:42:56Z"
       }
     },
     {
@@ -7310,7 +7310,7 @@
             "windows": {
               "total": 10
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7344,7 +7344,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7521,7 +7521,7 @@
             "windows": {
               "total": 55
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7555,7 +7555,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7697,13 +7697,13 @@
         "latest_prod_tag_repo": "nirs4all-ecosystem",
         "latest_any_tag": "v0.1.0",
         "expected_prod_version": "v0.1.0",
-        "commit": "50ea40cde741de176d7b8eb7a000bd95da0b5ea3",
+        "commit": "0a5b8653ba3c4b40a270c001d01749c22e5b7fd0",
         "latest_prod_tag_at": "2026-06-16T12:45:18Z",
         "latest_release_at": "2026-06-16T15:02:30Z",
         "latest_version_at": "2026-06-16T15:02:30Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-31T10:48:31Z",
-        "commits_ahead_of_latest_prod_tag": 856
+        "last_commit_at": "2026-12-31T16:41:57Z",
+        "commits_ahead_of_latest_prod_tag": 857
       },
       "rollup": "green",
       "flags": [],
@@ -7729,7 +7729,7 @@
             "windows": {
               "total": 0
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7755,7 +7755,7 @@
         "size_kb": 5329,
         "language": "Python",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T11:35:59Z",
+        "pushed_at": "2026-12-31T16:44:22Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -7764,14 +7764,14 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 19432,
+        "loc_code": 19443,
         "loc_comment": 577,
-        "loc_blank": 2312,
-        "loc_total": 22321,
+        "loc_blank": 2314,
+        "loc_total": 22334,
         "files": 42,
-        "tests": 280,
+        "tests": 281,
         "by_language": {
-          "Python": 18672,
+          "Python": 18683,
           "R": 704,
           "JavaScript": 52,
           "Shell": 4
@@ -7789,7 +7789,7 @@
         "dependabot_recent_failure": 0,
         "success_rate": 90.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T13:38:53Z"
+        "last_created_at": "2026-12-31T17:12:02Z"
       }
     },
     {
@@ -7837,7 +7837,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7871,7 +7871,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7950,7 +7950,7 @@
               "90d": 1016,
               "total": 1016
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7981,7 +7981,7 @@
             "windows": {
               "total": 19
             },
-            "observed_at": "2026-12-31T13:38:16.975033+00:00",
+            "observed_at": "2026-12-31T17:14:52.210586+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -8160,8 +8160,8 @@
     }
   ],
   "summary": {
-    "green": 105,
-    "stale": 2,
+    "green": 106,
+    "stale": 1,
     "pending": 5,
     "missing": 0,
     "broken": 0,
@@ -8176,11 +8176,11 @@
     "watchers": 3,
     "open_issues": 1,
     "open_prs": 28,
-    "loc_code": 2674196,
-    "loc_total": 3122035,
-    "tests": 26344,
-    "files": 10898,
-    "workflow_runs": 16545,
+    "loc_code": 2676605,
+    "loc_total": 3124715,
+    "tests": 26366,
+    "files": 10919,
+    "workflow_runs": 16571,
     "downloads_last_month": 96618
   },
   "visits": {
@@ -8256,7 +8256,7 @@
       }
     ],
     "error": null,
-    "observed_at": "2026-12-31T13:38:16.975033+00:00",
+    "observed_at": "2026-12-31T17:14:52.210586+00:00",
     "carried_forward": false
   },
   "search_console": {
@@ -8283,7 +8283,7 @@
     "issues": [],
     "resolved_issues": [],
     "error": null,
-    "observed_at": "2026-12-31T13:38:16.975033+00:00",
+    "observed_at": "2026-12-31T17:14:52.210586+00:00",
     "carried_forward": false
   }
 }
