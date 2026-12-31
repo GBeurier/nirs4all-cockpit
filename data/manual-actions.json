@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-31T12:51:07.678229+00:00",
+  "snapshot_generated_at": "2026-12-31T13:38:16.975033+00:00",
   "counts": {
     "total": 25,
-    "pending": 6,
-    "resolved": 19,
+    "pending": 7,
+    "resolved": 18,
     "blockers": 0,
-    "important": 6,
+    "important": 7,
     "info": 0
   },
   "actions": [
@@ -319,8 +319,8 @@
         "name": "nirs4alldatasets",
         "expect": "green"
       },
-      "resolved": true,
-      "check_note": "r-universe:nirs4alldatasets current 0.6.1 (status=green)"
+      "resolved": false,
+      "check_note": "r-universe:nirs4alldatasets status=stale version=0.6.1"
     },
     {
       "id": "pypi-publisher-providers",
