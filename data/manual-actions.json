@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-31T17:22:35.442159+00:00",
+  "snapshot_generated_at": "2026-12-31T19:06:29.795268+00:00",
   "counts": {
     "total": 25,
-    "pending": 6,
-    "resolved": 19,
+    "pending": 8,
+    "resolved": 17,
     "blockers": 0,
-    "important": 6,
+    "important": 8,
     "info": 0
   },
   "actions": [
@@ -257,8 +257,8 @@
         "name": "nirs4allformats",
         "expect": "green"
       },
-      "resolved": true,
-      "check_note": "r-universe:nirs4allformats current 0.6.0 (status=green)"
+      "resolved": false,
+      "check_note": "r-universe:nirs4allformats status=stale version=0.6.0"
     },
     {
       "id": "runiverse-io-rebuild",
@@ -319,8 +319,8 @@
         "name": "nirs4alldatasets",
         "expect": "green"
       },
-      "resolved": true,
-      "check_note": "r-universe:nirs4alldatasets current 0.7.0 (status=green)"
+      "resolved": false,
+      "check_note": "r-universe:nirs4alldatasets status=stale version=0.7.0"
     },
     {
       "id": "pypi-publisher-providers",
@@ -490,7 +490,7 @@
         "expect": "published"
       },
       "resolved": true,
-      "check_note": "crates:nirs4all-formats published 0.6.0 (status=green)"
+      "check_note": "crates:nirs4all-formats published 0.7.0 (status=green)"
     },
     {
       "id": "cran-resubmit-n4m-pls4all",

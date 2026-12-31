@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T17:22:35.442159+00:00",
+  "generated_at": "2026-12-31T19:06:29.795268+00:00",
   "generator": {
     "repo": "GBeurier/nirs4all-cockpit",
     "workflow": "collect.yml",
-    "run_id": "53007511360",
+    "run_id": "53022238456",
     "mode": "ci"
   },
   "packages": [
@@ -112,7 +112,7 @@
               "total": null
             },
             "observed_at": "2026-12-31T17:22:35.442159+00:00",
-            "carried_forward": false
+            "carried_forward": true
           },
           "evidence": {
             "version_endpoint": "https://pypi.org/pypi/nirs4all/json",
@@ -142,7 +142,7 @@
             "windows": {
               "total": 28
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -206,7 +206,7 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1849,
+        "total_runs": 1848,
         "recent_total": 95,
         "recent_success": 95,
         "recent_failure": 0,
@@ -288,7 +288,7 @@
             "windows": {
               "total": 3584
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -435,7 +435,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -469,7 +469,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -503,7 +503,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -595,7 +595,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -629,7 +629,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -660,7 +660,7 @@
             "windows": {
               "total": 560
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -821,13 +821,13 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 5337,
-            "total": 10542,
+            "last_month": 5380,
+            "total": 10585,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.8.0",
-                "downloads": 228
+                "downloads": 271
               },
               {
                 "version": "0.7.0",
@@ -885,10 +885,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 5337,
-              "total": 10542
+              "90d": 5380,
+              "total": 10585
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -972,20 +972,20 @@
       "repo": "nirs4all-formats",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.6.0",
-        "latest_prod_tag": "v0.6.0",
+        "manifest_version": "0.7.0",
+        "latest_prod_tag": "v0.7.0",
         "latest_prod_tag_repo": "nirs4all-formats",
-        "latest_any_tag": "v0.6.0",
-        "expected_prod_version": "v0.6.0",
-        "commit": "58341c932117d5ed1738ffb1483fa0c11b3d857a",
-        "latest_prod_tag_at": "2026-12-30T10:34:58Z",
-        "latest_release_at": "2026-12-30T10:52:35Z",
-        "latest_version_at": "2026-12-30T10:52:35Z",
+        "latest_any_tag": "v0.7.0",
+        "expected_prod_version": "v0.7.0",
+        "commit": "e4a6276771e753f374700e569bf2b1df7caababe",
+        "latest_prod_tag_at": "2026-12-31T18:12:34Z",
+        "latest_release_at": "2026-12-31T18:13:52Z",
+        "latest_version_at": "2026-12-31T18:13:52Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-30T10:21:43Z",
-        "commits_ahead_of_latest_prod_tag": 0
+        "last_commit_at": "2026-12-31T18:24:57Z",
+        "commits_ahead_of_latest_prod_tag": 1
       },
-      "rollup": "green",
+      "rollup": "stale",
       "flags": [],
       "targets": [
         {
@@ -1021,7 +1021,7 @@
           "registry": "pypi",
           "name": "nirs4all-formats",
           "reason": null,
-          "published_version": "0.6.0",
+          "published_version": "0.7.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -1041,7 +1041,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1055,7 +1055,7 @@
           "registry": "crates",
           "name": "nirs4all-formats-core",
           "reason": null,
-          "published_version": "0.6.0",
+          "published_version": "0.7.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -1065,13 +1065,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 5764,
-            "total": 7895,
+            "last_month": 5874,
+            "total": 8005,
             "source": "crates.io",
             "by_version": [
               {
+                "version": "0.7.0",
+                "downloads": 1
+              },
+              {
                 "version": "0.6.0",
-                "downloads": 682
+                "downloads": 791
               },
               {
                 "version": "0.5.0",
@@ -1144,19 +1148,15 @@
               {
                 "version": "0.2.9",
                 "downloads": 1597
-              },
-              {
-                "version": "0.2.8",
-                "downloads": 92
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 5764,
-              "total": 7895
+              "90d": 5874,
+              "total": 8005
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1170,7 +1170,7 @@
           "registry": "crates",
           "name": "nirs4all-formats",
           "reason": null,
-          "published_version": "0.6.0",
+          "published_version": "0.7.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -1180,13 +1180,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 5658,
-            "total": 7733,
+            "last_month": 5767,
+            "total": 7842,
             "source": "crates.io",
             "by_version": [
               {
+                "version": "0.7.0",
+                "downloads": 0
+              },
+              {
                 "version": "0.6.0",
-                "downloads": 671
+                "downloads": 780
               },
               {
                 "version": "0.5.0",
@@ -1259,19 +1263,15 @@
               {
                 "version": "0.2.9",
                 "downloads": 1728
-              },
-              {
-                "version": "0.2.8",
-                "downloads": 92
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 5658,
-              "total": 7733
+              "90d": 5767,
+              "total": 7842
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1285,7 +1285,7 @@
           "registry": "crates",
           "name": "nirs4all-formats-capi",
           "reason": null,
-          "published_version": "0.6.0",
+          "published_version": "0.7.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -1299,6 +1299,10 @@
             "total": 368,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.7.0",
+                "downloads": 0
+              },
               {
                 "version": "0.6.0",
                 "downloads": 2
@@ -1374,10 +1378,6 @@
               {
                 "version": "0.2.9",
                 "downloads": 19
-              },
-              {
-                "version": "0.2.8",
-                "downloads": 14
               }
             ],
             "windows": {
@@ -1386,7 +1386,7 @@
               "90d": 152,
               "total": 368
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1400,7 +1400,7 @@
           "registry": "crates",
           "name": "nirs4all-formats-cli",
           "reason": null,
-          "published_version": "0.6.0",
+          "published_version": "0.7.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -1414,6 +1414,10 @@
             "total": 374,
             "source": "crates.io",
             "by_version": [
+              {
+                "version": "0.7.0",
+                "downloads": 0
+              },
               {
                 "version": "0.6.0",
                 "downloads": 2
@@ -1489,10 +1493,6 @@
               {
                 "version": "0.2.9",
                 "downloads": 17
-              },
-              {
-                "version": "0.2.8",
-                "downloads": 18
               }
             ],
             "windows": {
@@ -1501,7 +1501,7 @@
               "90d": 157,
               "total": 374
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1515,7 +1515,7 @@
           "registry": "npm",
           "name": "@nirs4all/formats-wasm",
           "reason": null,
-          "published_version": "0.6.0",
+          "published_version": "0.7.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -1535,7 +1535,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1550,7 +1550,7 @@
           "name": "nirs4allformats",
           "reason": null,
           "published_version": "0.6.0",
-          "status": "green",
+          "status": "stale",
           "lifecycle": null,
           "lifecycle_reason": null,
           "former_version": null,
@@ -1607,7 +1607,7 @@
           "registry": "github-release",
           "name": "nirs4all-formats",
           "reason": null,
-          "published_version": "0.6.0",
+          "published_version": "0.7.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -1618,13 +1618,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 609,
+            "total": 632,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 609
+              "total": 632
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1668,26 +1668,26 @@
         {
           "file": "release.yml",
           "conclusion": "success",
-          "created_at": "2026-12-30T10:35:02Z",
-          "head_sha": "58341c932117d5ed1738ffb1483fa0c11b3d857a"
+          "created_at": "2026-12-31T18:12:40Z",
+          "head_sha": "32dad4e59c1fc45838f7e6551a6f32de60bd5c57"
         },
         {
           "file": "release-crates.yml",
           "conclusion": "success",
-          "created_at": "2026-12-30T10:35:02Z",
-          "head_sha": "58341c932117d5ed1738ffb1483fa0c11b3d857a"
+          "created_at": "2026-12-31T18:12:40Z",
+          "head_sha": "32dad4e59c1fc45838f7e6551a6f32de60bd5c57"
         },
         {
           "file": "release-npm.yml",
           "conclusion": "success",
-          "created_at": "2026-12-30T10:35:02Z",
-          "head_sha": "58341c932117d5ed1738ffb1483fa0c11b3d857a"
+          "created_at": "2026-12-31T18:12:40Z",
+          "head_sha": "32dad4e59c1fc45838f7e6551a6f32de60bd5c57"
         },
         {
           "file": "release-r.yml",
           "conclusion": "success",
-          "created_at": "2026-12-30T10:35:02Z",
-          "head_sha": "58341c932117d5ed1738ffb1483fa0c11b3d857a"
+          "created_at": "2026-12-31T18:12:40Z",
+          "head_sha": "32dad4e59c1fc45838f7e6551a6f32de60bd5c57"
         }
       ],
       "issues": {
@@ -1704,7 +1704,7 @@
         "size_kb": 128113,
         "language": "Rust",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T16:08:29Z",
+        "pushed_at": "2026-12-31T18:24:59Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -1713,14 +1713,14 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 260000,
-        "loc_comment": 4510,
-        "loc_blank": 5744,
-        "loc_total": 270254,
-        "files": 287,
-        "tests": 554,
+        "loc_code": 261827,
+        "loc_comment": 4570,
+        "loc_blank": 5843,
+        "loc_total": 272240,
+        "files": 290,
+        "tests": 571,
         "by_language": {
-          "Rust": 248592,
+          "Rust": 250419,
           "JavaScript": 3581,
           "Python": 3357,
           "R": 1415,
@@ -1736,15 +1736,15 @@
       },
       "actions_stats": {
         "workflows": 15,
-        "total_runs": 952,
-        "recent_total": 50,
-        "recent_success": 43,
-        "recent_failure": 0,
-        "dependabot_recent_total": 50,
+        "total_runs": 962,
+        "recent_total": 56,
+        "recent_success": 47,
+        "recent_failure": 1,
+        "dependabot_recent_total": 44,
         "dependabot_recent_failure": 0,
-        "success_rate": 100.0,
-        "last_conclusion": "skipped",
-        "last_created_at": "2026-12-30T11:19:15Z"
+        "success_rate": 97.9,
+        "last_conclusion": "success",
+        "last_created_at": "2026-12-31T18:25:02Z"
       }
     },
     {
@@ -1821,7 +1821,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1845,17 +1845,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 3489,
-            "total": 6445,
+            "last_month": 3545,
+            "total": 6501,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.8.1",
-                "downloads": 40
+                "downloads": 60
               },
               {
                 "version": "0.8.0",
-                "downloads": 253
+                "downloads": 289
               },
               {
                 "version": "0.7.1",
@@ -1933,10 +1933,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 3489,
-              "total": 6445
+              "90d": 3545,
+              "total": 6501
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -1960,17 +1960,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 3334,
-            "total": 6185,
+            "last_month": 3390,
+            "total": 6241,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.8.1",
-                "downloads": 38
+                "downloads": 58
               },
               {
                 "version": "0.8.0",
-                "downloads": 250
+                "downloads": 286
               },
               {
                 "version": "0.7.1",
@@ -2048,10 +2048,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 3334,
-              "total": 6185
+              "90d": 3390,
+              "total": 6241
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2166,7 +2166,7 @@
               "90d": 244,
               "total": 596
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2281,7 +2281,7 @@
               "90d": 253,
               "total": 624
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2315,7 +2315,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2378,7 +2378,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2409,7 +2409,7 @@
             "windows": {
               "total": 912
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2538,20 +2538,20 @@
       "repo": "nirs4all-datasets",
       "owner": "GBeurier",
       "source": {
-        "manifest_version": "0.7.0",
-        "latest_prod_tag": "v0.7.0",
+        "manifest_version": "0.8.0",
+        "latest_prod_tag": "v0.8.0",
         "latest_prod_tag_repo": "nirs4all-datasets",
-        "latest_any_tag": "v0.7.0",
-        "expected_prod_version": "v0.7.0",
-        "commit": "ab21288cbfa5e75f06b02467a2029cf3bbbfa95b",
-        "latest_prod_tag_at": "2026-12-31T13:08:28Z",
-        "latest_release_at": "2026-12-31T13:09:00Z",
-        "latest_version_at": "2026-12-31T13:09:00Z",
+        "latest_any_tag": "v0.8.0",
+        "expected_prod_version": "v0.8.0",
+        "commit": "9d896f1d0593ff709f93e4e7308fc3ef59936f2c",
+        "latest_prod_tag_at": "2026-12-31T18:19:09Z",
+        "latest_release_at": "2026-12-31T18:23:48Z",
+        "latest_version_at": "2026-12-31T18:23:48Z",
         "latest_version_source": "release",
-        "last_commit_at": "2026-12-31T12:50:18Z",
-        "commits_ahead_of_latest_prod_tag": 0
+        "last_commit_at": "2026-12-31T18:27:14Z",
+        "commits_ahead_of_latest_prod_tag": 2
       },
-      "rollup": "green",
+      "rollup": "stale",
       "flags": [],
       "targets": [
         {
@@ -2587,7 +2587,7 @@
           "registry": "pypi",
           "name": "nirs4all-datasets",
           "reason": null,
-          "published_version": "0.7.0",
+          "published_version": "0.8.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -2607,7 +2607,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2621,7 +2621,7 @@
           "registry": "crates",
           "name": "nirs4all-datasets-core",
           "reason": null,
-          "published_version": "0.7.0",
+          "published_version": "0.8.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -2631,13 +2631,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 415,
-            "total": 877,
+            "last_month": 427,
+            "total": 889,
             "source": "crates.io",
             "by_version": [
               {
-                "version": "0.7.0",
+                "version": "0.8.0",
                 "downloads": 0
+              },
+              {
+                "version": "0.7.0",
+                "downloads": 12
               },
               {
                 "version": "0.6.1",
@@ -2710,19 +2714,15 @@
               {
                 "version": "0.3.10",
                 "downloads": 47
-              },
-              {
-                "version": "0.3.9",
-                "downloads": 27
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 415,
-              "total": 877
+              "90d": 427,
+              "total": 889
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2736,7 +2736,7 @@
           "registry": "crates",
           "name": "nirs4all-datasets-capi",
           "reason": null,
-          "published_version": "0.7.0",
+          "published_version": "0.8.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -2746,13 +2746,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 168,
-            "total": 436,
+            "last_month": 169,
+            "total": 437,
             "source": "crates.io",
             "by_version": [
               {
-                "version": "0.7.0",
+                "version": "0.8.0",
                 "downloads": 0
+              },
+              {
+                "version": "0.7.0",
+                "downloads": 1
               },
               {
                 "version": "0.6.1",
@@ -2825,19 +2829,15 @@
               {
                 "version": "0.3.10",
                 "downloads": 14
-              },
-              {
-                "version": "0.3.9",
-                "downloads": 14
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 168,
-              "total": 436
+              "90d": 169,
+              "total": 437
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2851,7 +2851,7 @@
           "registry": "crates",
           "name": "nirs4all-datasets-cli",
           "reason": null,
-          "published_version": "0.7.0",
+          "published_version": "0.8.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -2861,13 +2861,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 180,
-            "total": 448,
+            "last_month": 181,
+            "total": 449,
             "source": "crates.io",
             "by_version": [
               {
-                "version": "0.7.0",
+                "version": "0.8.0",
                 "downloads": 0
+              },
+              {
+                "version": "0.7.0",
+                "downloads": 1
               },
               {
                 "version": "0.6.1",
@@ -2940,19 +2944,15 @@
               {
                 "version": "0.3.10",
                 "downloads": 14
-              },
-              {
-                "version": "0.3.9",
-                "downloads": 20
               }
             ],
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 180,
-              "total": 448
+              "90d": 181,
+              "total": 449
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -2966,7 +2966,7 @@
           "registry": "npm",
           "name": "@nirs4all/datasets-wasm",
           "reason": null,
-          "published_version": "0.7.0",
+          "published_version": "0.8.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -2986,7 +2986,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3001,7 +3001,7 @@
           "name": "nirs4alldatasets",
           "reason": null,
           "published_version": "0.7.0",
-          "status": "green",
+          "status": "stale",
           "lifecycle": null,
           "lifecycle_reason": null,
           "former_version": null,
@@ -3049,7 +3049,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3063,7 +3063,7 @@
           "registry": "github-release",
           "name": "nirs4all-datasets",
           "reason": null,
-          "published_version": "0.7.0",
+          "published_version": "0.8.0",
           "status": "green",
           "lifecycle": null,
           "lifecycle_reason": null,
@@ -3074,13 +3074,13 @@
             "last_day": null,
             "last_week": null,
             "last_month": null,
-            "total": 761,
+            "total": 774,
             "source": "github-release-assets",
             "by_version": [],
             "windows": {
-              "total": 761
+              "total": 774
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3124,26 +3124,26 @@
         {
           "file": "release-python.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T13:08:33Z",
-          "head_sha": "ab21288cbfa5e75f06b02467a2029cf3bbbfa95b"
+          "created_at": "2026-12-31T18:19:17Z",
+          "head_sha": "b2b4f534c4321075e97d0eb88d07393767b51bfe"
         },
         {
           "file": "release-crates.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T13:08:33Z",
-          "head_sha": "ab21288cbfa5e75f06b02467a2029cf3bbbfa95b"
+          "created_at": "2026-12-31T18:19:17Z",
+          "head_sha": "b2b4f534c4321075e97d0eb88d07393767b51bfe"
         },
         {
           "file": "release-npm.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T13:08:33Z",
-          "head_sha": "ab21288cbfa5e75f06b02467a2029cf3bbbfa95b"
+          "created_at": "2026-12-31T18:19:17Z",
+          "head_sha": "b2b4f534c4321075e97d0eb88d07393767b51bfe"
         },
         {
           "file": "release-r.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T13:08:33Z",
-          "head_sha": "ab21288cbfa5e75f06b02467a2029cf3bbbfa95b"
+          "created_at": "2026-12-31T18:19:17Z",
+          "head_sha": "b2b4f534c4321075e97d0eb88d07393767b51bfe"
         }
       ],
       "issues": {
@@ -3157,10 +3157,10 @@
         "open_prs": 4,
         "closed_prs": 6,
         "merged_prs": 0,
-        "size_kb": 367712,
+        "size_kb": 369015,
         "language": "Python",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T17:08:23Z",
+        "pushed_at": "2026-12-31T18:27:17Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -3169,22 +3169,22 @@
         "traffic_available": false
       },
       "code_stats": {
-        "loc_code": 72129,
-        "loc_comment": 4925,
-        "loc_blank": 8456,
-        "loc_total": 85510,
-        "files": 317,
-        "tests": 1011,
+        "loc_code": 113319,
+        "loc_comment": 5225,
+        "loc_blank": 9788,
+        "loc_total": 128332,
+        "files": 405,
+        "tests": 1053,
         "by_language": {
-          "Python": 43333,
-          "Rust": 18245,
-          "JavaScript": 5526,
+          "Rust": 59240,
+          "Python": 43400,
+          "JavaScript": 5564,
           "CSS": 3243,
           "HTML": 699,
           "Shell": 334,
-          "C": 246,
-          "R": 240,
-          "MATLAB/Octave": 203,
+          "R": 284,
+          "C": 252,
+          "MATLAB/Octave": 243,
           "C/C++ header": 60
         },
         "coverage_pct": 63.4,
@@ -3192,15 +3192,15 @@
       },
       "actions_stats": {
         "workflows": 14,
-        "total_runs": 740,
+        "total_runs": 750,
         "recent_total": 61,
-        "recent_success": 61,
-        "recent_failure": 0,
+        "recent_success": 59,
+        "recent_failure": 1,
         "dependabot_recent_total": 39,
         "dependabot_recent_failure": 0,
-        "success_rate": 100.0,
+        "success_rate": 98.3,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T13:08:33Z"
+        "last_created_at": "2026-12-31T18:27:19Z"
       }
     },
     {
@@ -3245,7 +3245,7 @@
             "windows": {
               "total": 2
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3337,7 +3337,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3442,7 +3442,7 @@
             "windows": {
               "total": 6
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3476,7 +3476,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3643,13 +3643,13 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 1645,
-            "total": 5459,
+            "last_month": 1653,
+            "total": 5467,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.11.3",
-                "downloads": 0
+                "downloads": 8
               },
               {
                 "version": "0.11.2",
@@ -3731,10 +3731,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 1645,
-              "total": 5459
+              "90d": 1653,
+              "total": 5467
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3765,7 +3765,7 @@
             "windows": {
               "total": 2
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3835,7 +3835,7 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1849,
+        "total_runs": 1848,
         "recent_total": 95,
         "recent_success": 95,
         "recent_failure": 0,
@@ -3891,7 +3891,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -3955,7 +3955,7 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1849,
+        "total_runs": 1848,
         "recent_total": 95,
         "recent_success": 95,
         "recent_failure": 0,
@@ -4011,7 +4011,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4075,7 +4075,7 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1849,
+        "total_runs": 1848,
         "recent_total": 95,
         "recent_success": 95,
         "recent_failure": 0,
@@ -4128,7 +4128,7 @@
             "windows": {
               "total": 4
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4192,7 +4192,7 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1849,
+        "total_runs": 1848,
         "recent_total": 95,
         "recent_success": 95,
         "recent_failure": 0,
@@ -4245,7 +4245,7 @@
             "windows": {
               "total": 2
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4308,7 +4308,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4372,7 +4372,7 @@
       },
       "actions_stats": {
         "workflows": 32,
-        "total_runs": 1849,
+        "total_runs": 1848,
         "recent_total": 95,
         "recent_success": 95,
         "recent_failure": 0,
@@ -4428,7 +4428,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4573,7 +4573,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4686,7 +4686,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4828,7 +4828,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4862,7 +4862,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -4886,13 +4886,13 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 2651,
-            "total": 7701,
+            "last_month": 2701,
+            "total": 7751,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.13.1",
-                "downloads": 0
+                "downloads": 50
               },
               {
                 "version": "0.13.0",
@@ -4974,10 +4974,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 2651,
-              "total": 7701
+              "90d": 2701,
+              "total": 7751
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5001,13 +5001,13 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 4463,
-            "total": 10405,
+            "last_month": 4537,
+            "total": 10479,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.13.1",
-                "downloads": 0
+                "downloads": 74
               },
               {
                 "version": "0.13.0",
@@ -5089,10 +5089,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 4463,
-              "total": 10405
+              "90d": 4537,
+              "total": 10479
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5116,17 +5116,17 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 421,
-            "total": 1154,
+            "last_month": 437,
+            "total": 1170,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.13.1",
-                "downloads": 0
+                "downloads": 15
               },
               {
                 "version": "0.13.0",
-                "downloads": 15
+                "downloads": 16
               },
               {
                 "version": "0.12.1",
@@ -5204,10 +5204,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 421,
-              "total": 1154
+              "90d": 437,
+              "total": 1170
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5231,13 +5231,13 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 236,
-            "total": 875,
+            "last_month": 237,
+            "total": 876,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.13.1",
-                "downloads": 0
+                "downloads": 1
               },
               {
                 "version": "0.13.0",
@@ -5319,10 +5319,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 236,
-              "total": 875
+              "90d": 237,
+              "total": 876
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5346,13 +5346,13 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 270,
-            "total": 961,
+            "last_month": 281,
+            "total": 972,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.13.1",
-                "downloads": 0
+                "downloads": 11
               },
               {
                 "version": "0.13.0",
@@ -5434,10 +5434,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 270,
-              "total": 961
+              "90d": 281,
+              "total": 972
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5622,7 +5622,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5656,7 +5656,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5709,13 +5709,13 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 3977,
-            "total": 9426,
+            "last_month": 4021,
+            "total": 9470,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.4.0",
-                "downloads": 339
+                "downloads": 382
               },
               {
                 "version": "0.3.2",
@@ -5783,7 +5783,7 @@
               },
               {
                 "version": "0.2.4",
-                "downloads": 371
+                "downloads": 372
               },
               {
                 "version": "0.2.3",
@@ -5797,10 +5797,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 3977,
-              "total": 9426
+              "90d": 4021,
+              "total": 9470
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -5824,13 +5824,13 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 4604,
-            "total": 10797,
+            "last_month": 4653,
+            "total": 10846,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.4.0",
-                "downloads": 372
+                "downloads": 420
               },
               {
                 "version": "0.3.2",
@@ -5898,7 +5898,7 @@
               },
               {
                 "version": "0.2.4",
-                "downloads": 431
+                "downloads": 432
               },
               {
                 "version": "0.2.3",
@@ -5912,10 +5912,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 4604,
-              "total": 10797
+              "90d": 4653,
+              "total": 10846
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6030,7 +6030,7 @@
               "90d": 150,
               "total": 497
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6145,7 +6145,7 @@
               "90d": 91,
               "total": 385
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6260,7 +6260,7 @@
               "90d": 79,
               "total": 384
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6284,13 +6284,13 @@
           "downloads": {
             "last_day": null,
             "last_week": null,
-            "last_month": 4254,
-            "total": 6777,
+            "last_month": 4302,
+            "total": 6825,
             "source": "crates.io",
             "by_version": [
               {
                 "version": "0.4.0",
-                "downloads": 364
+                "downloads": 412
               },
               {
                 "version": "0.3.2",
@@ -6372,10 +6372,10 @@
             "windows": {
               "7d": null,
               "30d": null,
-              "90d": 4254,
-              "total": 6777
+              "90d": 4302,
+              "total": 6825
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6597,7 +6597,7 @@
             "windows": {
               "total": 0
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6770,7 +6770,7 @@
             "windows": {
               "total": 29
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -6905,7 +6905,7 @@
             "windows": {
               "total": 2
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7017,7 +7017,7 @@
             "windows": {
               "total": 6
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7051,7 +7051,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7167,13 +7167,13 @@
         "latest_prod_tag_repo": "nirs4all-cockpit",
         "latest_any_tag": "v0.1.8",
         "expected_prod_version": "v0.1.8",
-        "commit": "79f77c3ff9a41c9f6699d267abb56b79f7b45b23",
+        "commit": "fbfc7b37040999b53f90976f0a4682551ba3ace7",
         "latest_prod_tag_at": "2026-09-04T15:59:32Z",
         "latest_release_at": "2026-07-07T13:26:15Z",
         "latest_version_at": "2026-09-04T15:59:32Z",
         "latest_version_source": "tag",
-        "last_commit_at": "2026-12-31T17:19:50Z",
-        "commits_ahead_of_latest_prod_tag": 696
+        "last_commit_at": "2026-12-31T17:26:58Z",
+        "commits_ahead_of_latest_prod_tag": 697
       },
       "rollup": "green",
       "flags": [],
@@ -7212,8 +7212,8 @@
         {
           "file": "pages.yml",
           "conclusion": "success",
-          "created_at": "2026-12-31T17:19:57Z",
-          "head_sha": "79f77c3ff9a41c9f6699d267abb56b79f7b45b23"
+          "created_at": "2026-12-31T17:27:04Z",
+          "head_sha": "fbfc7b37040999b53f90976f0a4682551ba3ace7"
         }
       ],
       "issues": {
@@ -7227,10 +7227,10 @@
         "open_prs": 1,
         "closed_prs": 0,
         "merged_prs": 0,
-        "size_kb": 2227,
+        "size_kb": 2260,
         "language": "Python",
         "license": "AGPL-3.0",
-        "pushed_at": "2026-12-31T17:19:51Z",
+        "pushed_at": "2026-12-31T17:26:59Z",
         "default_branch": "main",
         "traffic_views_14d": null,
         "traffic_views_uniques": null,
@@ -7257,7 +7257,7 @@
       },
       "actions_stats": {
         "workflows": 4,
-        "total_runs": 1477,
+        "total_runs": 1479,
         "recent_total": 100,
         "recent_success": 96,
         "recent_failure": 2,
@@ -7265,7 +7265,7 @@
         "dependabot_recent_failure": 0,
         "success_rate": 98.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T17:19:57Z"
+        "last_created_at": "2026-12-31T17:27:04Z"
       }
     },
     {
@@ -7310,7 +7310,7 @@
             "windows": {
               "total": 10
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7344,7 +7344,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7521,7 +7521,7 @@
             "windows": {
               "total": 55
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7555,7 +7555,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7729,7 +7729,7 @@
             "windows": {
               "total": 0
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7752,7 +7752,7 @@
         "open_prs": 0,
         "closed_prs": 0,
         "merged_prs": 0,
-        "size_kb": 5329,
+        "size_kb": 5333,
         "language": "Python",
         "license": "AGPL-3.0",
         "pushed_at": "2026-12-31T16:44:22Z",
@@ -7789,7 +7789,7 @@
         "dependabot_recent_failure": 0,
         "success_rate": 90.0,
         "last_conclusion": "success",
-        "last_created_at": "2026-12-31T17:24:09Z"
+        "last_created_at": "2026-12-31T18:53:22Z"
       }
     },
     {
@@ -7837,7 +7837,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7871,7 +7871,7 @@
               "90d": null,
               "total": null
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7950,7 +7950,7 @@
               "90d": 1016,
               "total": 1016
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -7981,7 +7981,7 @@
             "windows": {
               "total": 19
             },
-            "observed_at": "2026-12-31T17:22:35.442159+00:00",
+            "observed_at": "2026-12-31T19:06:29.795268+00:00",
             "carried_forward": false
           },
           "evidence": {
@@ -8160,8 +8160,8 @@
     }
   ],
   "summary": {
-    "green": 107,
-    "stale": 0,
+    "green": 105,
+    "stale": 2,
     "pending": 5,
     "missing": 0,
     "broken": 0,
@@ -8176,12 +8176,12 @@
     "watchers": 3,
     "open_issues": 1,
     "open_prs": 28,
-    "loc_code": 2676605,
-    "loc_total": 3124715,
-    "tests": 26366,
-    "files": 10919,
-    "workflow_runs": 16573,
-    "downloads_last_month": 96618
+    "loc_code": 2719622,
+    "loc_total": 3169523,
+    "tests": 26425,
+    "files": 11010,
+    "workflow_runs": 16594,
+    "downloads_last_month": 97307
   },
   "visits": {
     "available": true,
@@ -8256,7 +8256,7 @@
       }
     ],
     "error": null,
-    "observed_at": "2026-12-31T17:22:35.442159+00:00",
+    "observed_at": "2026-12-31T19:06:29.795268+00:00",
     "carried_forward": false
   },
   "search_console": {
@@ -8283,7 +8283,7 @@
     "issues": [],
     "resolved_issues": [],
     "error": null,
-    "observed_at": "2026-12-31T17:22:35.442159+00:00",
+    "observed_at": "2026-12-31T19:06:29.795268+00:00",
     "carried_forward": false
   }
 }
